@@ -1,0 +1,581 @@
+{
+  "name": "Fused-Head Labs CGEL treebank",
+  "schema_version": 1,
+  "snapshot_commit": "6a4bc0abb49ce3ce86a3770e5fe71d1f16f2d5f8",
+  "upstream_manifest_sha256": "7a97d2c655bfe07019367f8e4e128678325fecbafbbcee6ab0f3e594cc6e5a6e",
+  "drafts": 51288,
+  "draft_source_counts": {
+    "ewt": 9243,
+    "cgelbank": 235,
+    "gum": 6899,
+    "oanc": 34911
+  },
+  "cgelbank_references": 299,
+  "files": {
+    "cgelbank-001.cgel": {
+      "tree_count": 235,
+      "sha256": "ed566ae470ee93a54029b672805472bab34959dc427eb27a20dbe9cc2ac7cd67"
+    },
+    "oanc-001.cgel": {
+      "tree_count": 2000,
+      "sha256": "068d9bac3fe9a792862c8a5db31a86deb9d3a2c91197945f309965461378330d"
+    },
+    "oanc-002.cgel": {
+      "tree_count": 2000,
+      "sha256": "c2e9c083f50c2431c77eb0128fd5fc28d13f540d4b99f3e9cc6fdc28206b826f"
+    },
+    "oanc-003.cgel": {
+      "tree_count": 2000,
+      "sha256": "8140dc0734923db8e22e7f58941d4ea008ade9c2c06f20559aa25336b6043690"
+    },
+    "oanc-004.cgel": {
+      "tree_count": 2000,
+      "sha256": "85114b76b1c846885db5fb856bdbecd6a777221e9f3eb8c7ff16158c3509094f"
+    },
+    "oanc-005.cgel": {
+      "tree_count": 2000,
+      "sha256": "fc31539c2d531414b2a5f6483a4db633ab0aadc9883f3e2dae194aa4093fdd3b"
+    },
+    "oanc-006.cgel": {
+      "tree_count": 2000,
+      "sha256": "e767e3097f7b6e0a4c4809f071a3786ebb2c88eb73b4ef726ae050677e448a70"
+    },
+    "oanc-007.cgel": {
+      "tree_count": 2000,
+      "sha256": "b3b29ce8289e2a7d1aa2dc379b2fcafbf4da692229503e12db93074b8f8c3e66"
+    },
+    "oanc-008.cgel": {
+      "tree_count": 2000,
+      "sha256": "25035baf1729d20ff525a74c80c5b688b7526b47a440e6c03073efad250b1bae"
+    },
+    "oanc-009.cgel": {
+      "tree_count": 2000,
+      "sha256": "042dafbd49174dd9b4e941ee3054ef525ea1a0859c14f16d7300ab7f0d7ff99b"
+    },
+    "oanc-010.cgel": {
+      "tree_count": 2000,
+      "sha256": "f9db1635ca24c967f8f4b60fa0e7373f496e2f355a8575621009e95103e3cc07"
+    },
+    "oanc-011.cgel": {
+      "tree_count": 2000,
+      "sha256": "b3a0e82bc446693f425ba697b5a1600b812946cbc5c6258d10130fccbf5f61fa"
+    },
+    "oanc-012.cgel": {
+      "tree_count": 2000,
+      "sha256": "b0524ce4f32812714ac869fb827e2b25d8d0daab0283ed2b1b425535d5137a23"
+    },
+    "oanc-013.cgel": {
+      "tree_count": 2000,
+      "sha256": "2eab5dbc186a3cb71f3e18769b1a145670ccacc0c6af83ec7d670f1e007510b9"
+    },
+    "oanc-014.cgel": {
+      "tree_count": 2000,
+      "sha256": "a8617edc2486b5c77a79542528e2417080b754a1fdfc2736b2d54fdbde1916fe"
+    },
+    "oanc-015.cgel": {
+      "tree_count": 2000,
+      "sha256": "854f0c4a17aa85d5de7a732d0b0d65ae96090372fa656db7fbedac66bcbbf252"
+    },
+    "oanc-016.cgel": {
+      "tree_count": 2000,
+      "sha256": "f3a9e6a3c81c6c659f46b9674062e06518a3d49dbb9e2083a4bc60a1c0fd57bf"
+    },
+    "oanc-017.cgel": {
+      "tree_count": 2000,
+      "sha256": "08aaa7c0edf3e99a57a02d44fdbddeae69476b15e2e09bc6cdf9e0fe0d18f6b6"
+    },
+    "oanc-018.cgel": {
+      "tree_count": 911,
+      "sha256": "31064e040ac68d8e23804e0e64b91bcc5939fb3ea14b758082b429009015f923"
+    },
+    "cgelbank.cgel": {
+      "tree_count": 299,
+      "sha256": "5197640cb11c8c6cd1d503512f6423027bcbb744cd6283f42105c9de66fdb852"
+    }
+  },
+  "source_linked_files": {
+    "ewt-001.jsonl": {
+      "tree_count": 2000,
+      "sha256": "fd8cb2013dbe08956631f2f9aefd8af1572d5165341d737718798513e1d47825"
+    },
+    "ewt-002.jsonl": {
+      "tree_count": 2000,
+      "sha256": "515f2c7bedfad023278b9d605898e0177dcbcec3bb676dcb7fdc019b68eb9e52"
+    },
+    "ewt-003.jsonl": {
+      "tree_count": 2000,
+      "sha256": "12824cf70f798c1a13c8fa976a8c0049f353fffb1bf393dcf2020cccbd7cebb4"
+    },
+    "ewt-004.jsonl": {
+      "tree_count": 2000,
+      "sha256": "c9b1ff8e0d3018852b6e3ab5e7c82b89b7aba17f40a55f535b34c3e922bb20dd"
+    },
+    "gum-001.jsonl": {
+      "tree_count": 2000,
+      "sha256": "2ef8eb76052f9bf4ca61e261ae129f51297d2f326e1942d48c55386ac9d5d63f"
+    },
+    "ewt-005.jsonl": {
+      "tree_count": 1243,
+      "sha256": "4b85510f08145b1fd7719d507476a2d30ca7d3fead56b90cb6190d0db3ebe3c8"
+    },
+    "gum-002.jsonl": {
+      "tree_count": 2000,
+      "sha256": "cb11ee60578cfb7b4931eb7efd84a22c3aba3eba8629bd3e71b61b9b42e00447"
+    },
+    "gum-003.jsonl": {
+      "tree_count": 2000,
+      "sha256": "10ef6679d729650c63dfdc6b8199fa7c24e78bbe594bb3585cd72875ee137444"
+    },
+    "gum-004.jsonl": {
+      "tree_count": 899,
+      "sha256": "3240749b7e9f4f6e0f2cfdcdfef9c09eba9b2453f09ad34ea20e95aad1f19af5"
+    }
+  },
+  "source_sentence_releases": {
+    "ewt": {
+      "en_ewt-ud-train.conllu": "3fb78e2b55482c8ee00caa653af436c88c9e5bc9a73ce26e4ae3ddc79d2b7e7b",
+      "en_ewt-ud-test.conllu": "e266e515a0a7547657ed3d90d9ba46487d6bd251f27ad4269d4e8a427c8555cd"
+    },
+    "gum": {
+      "en_gum-ud-train.conllu": "4c00aca285e0f3845bd811dd1fb61a67322bebf5d0317af005d774d167f50c52"
+    }
+  },
+  "source_collections": {
+    "CGELBank": {
+      "url": "https://github.com/nert-nlp/cgel",
+      "revision": "d0a2c2d8c522b23d5aa879fc9cb94948f4285b2c",
+      "published_dataset_license": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Brett Reynolds, Aryaman Arora, Nathan Schneider, and CGELBank contributors. The source trees retain their original per-tree credits."
+    },
+    "UD English EWT": {
+      "url": "https://github.com/UniversalDependencies/UD_English-EWT",
+      "release": "UD 2.15",
+      "file": "en_ewt-ud-test.conllu",
+      "file_sha256": "e266e515a0a7547657ed3d90d9ba46487d6bd251f27ad4269d4e8a427c8555cd",
+      "annotation_license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "train_file": "en_ewt-ud-train.conllu",
+      "train_file_sha256": "3fb78e2b55482c8ee00caa653af436c88c9e5bc9a73ce26e4ae3ddc79d2b7e7b"
+    },
+    "text_rights": "The underlying source texts retain their original rights. Source locations are recorded on each tree.",
+    "UD English GUM": {
+      "train_file": "en_gum-ud-train.conllu",
+      "train_file_sha256": "4c00aca285e0f3845bd811dd1fb61a67322bebf5d0317af005d774d167f50c52",
+      "license": "CC BY-NC-SA 4.0 for the GUM treebank, with source-text attribution in the run manifest."
+    },
+    "Open American National Corpus": {
+      "release": "https://anc.org/OANC/index.html",
+      "sampling": "Written text, excluding letters. Source documents and character spans recorded."
+    }
+  },
+  "cgelbank_import": {
+    "file": "cgelbank.cgel",
+    "revision": "d0a2c2d8c522b23d5aa879fc9cb94948f4285b2c",
+    "source_files": [
+      {
+        "file": "datasets/ewt-test_iaa50.cgel",
+        "count": 50,
+        "sha256": "4929bb7ea5c98d247204c090259584c2c7fe167507b516d391dde61e50806e8b"
+      },
+      {
+        "file": "datasets/ewt-test_pilot5.cgel",
+        "count": 5,
+        "sha256": "0dff5407f8d26e2bc95a7b76f1d511f921d4e71b9e108ef348d4cdcc9378f5bb"
+      },
+      {
+        "file": "datasets/ewt.cgel",
+        "count": 100,
+        "sha256": "ed67213fd8aebcf45bed35fb4aba8f0e242d0df7c7de1f979fe82dabeed10554"
+      },
+      {
+        "file": "datasets/twitter.cgel",
+        "count": 65,
+        "sha256": "b1ecc28399391ae82d260a9d1e08689aa08e4f26fb2ee518605af1a69bf1808c"
+      },
+      {
+        "file": "datasets/trial/ewt-trial.cgel",
+        "count": 27,
+        "sha256": "454d26d06ccac7ba3e6f5df5c00500d1c55182ac2ee758f3c1828b1626ab30d3"
+      },
+      {
+        "file": "datasets/trial/twitter-etc-trial.cgel",
+        "count": 10,
+        "sha256": "29a315cb0badc4e31a1a5b1a05a83fdbe50eebca59209a3313e82479401c3558"
+      },
+      {
+        "file": "datasets/oneoff/abortion.cgel",
+        "count": 1,
+        "sha256": "fba0e755423fd45faf6bf8db8034c947c282941d3e3ab0819e25ccec4b78aaae"
+      },
+      {
+        "file": "datasets/oneoff/appetite.cgel",
+        "count": 1,
+        "sha256": "b5f5067305e4ef42c50d39d911a920bd1394330f5857997fbae8af95f6b883bf"
+      },
+      {
+        "file": "datasets/oneoff/atonement.cgel",
+        "count": 1,
+        "sha256": "6588a9683da5e5c10cab992f4b9ecd339dc160c457c1a67fd04f76a100277fa0"
+      },
+      {
+        "file": "datasets/oneoff/authority.cgel",
+        "count": 1,
+        "sha256": "64a2b06b38dcb65f2a0210a1407e10b0c56fe7b85a54298090534b992c8b9a92"
+      },
+      {
+        "file": "datasets/oneoff/bakhmut.cgel",
+        "count": 1,
+        "sha256": "fd7e8bca34b5402c4563cb93150d4cb38ffd33a5e00f0c90da74c2ce23ce4540"
+      },
+      {
+        "file": "datasets/oneoff/bedtime.cgel",
+        "count": 1,
+        "sha256": "2509774345cd26c75be72ea092283964434524dc8561cf181a4440e9e7e81fcf"
+      },
+      {
+        "file": "datasets/oneoff/bethebest.cgel",
+        "count": 1,
+        "sha256": "a6f47509d58c15960e556753c03e985cf5d9e65e797e5336a93a8acc842d0d00"
+      },
+      {
+        "file": "datasets/oneoff/bullying.cgel",
+        "count": 1,
+        "sha256": "59b262d991443cb85e661fd5fbcbc8cc72bf42e753e2e7f8b6c88aa9bd291c5e"
+      },
+      {
+        "file": "datasets/oneoff/conferees.cgel",
+        "count": 1,
+        "sha256": "89c8d1761f7997d895edd4d107ed0a784c21bc3654ff9771f8ae412e97acefac"
+      },
+      {
+        "file": "datasets/oneoff/debtbomb.cgel",
+        "count": 1,
+        "sha256": "6a871e358ab33ae548775397e6cf09520bfc0a08c4ffb53811723020988fbaaa"
+      },
+      {
+        "file": "datasets/oneoff/dinner.cgel",
+        "count": 1,
+        "sha256": "04284c278b7c024f27dad070c2a45924ed3852d10b24dd2166ca8f238e5696e9"
+      },
+      {
+        "file": "datasets/oneoff/elton.cgel",
+        "count": 1,
+        "sha256": "c176f9dbd6e884b57aca106b13342c18b2fa9f65137944bb5e9eb04dbd57e535"
+      },
+      {
+        "file": "datasets/oneoff/haggadah.cgel",
+        "count": 1,
+        "sha256": "379dd3b51388e5c4e45f7197a39ae6e88f10f8941ae4ce24ee653989d3ab01e9"
+      },
+      {
+        "file": "datasets/oneoff/handup.cgel",
+        "count": 1,
+        "sha256": "2c0c4f7d1ab6926c0365f09d4d522c0205255ec19f22948ee7947de6edf03106"
+      },
+      {
+        "file": "datasets/oneoff/historicalstudy.cgel",
+        "count": 1,
+        "sha256": "9e8474f41d7250a51a77837f70b58c463cb965b7b7ded3880ba6d372e744b3f2"
+      },
+      {
+        "file": "datasets/oneoff/howcommon.cgel",
+        "count": 1,
+        "sha256": "065d3d62e9af41a0262ee5a15024359bafee2b69eb69009ffeb43ad602e0d2b7"
+      },
+      {
+        "file": "datasets/oneoff/howstupid.cgel",
+        "count": 1,
+        "sha256": "09fe2417ef820c635f09a21a39974aadd715fda4068d84a63ccc7d9a07dd2358"
+      },
+      {
+        "file": "datasets/oneoff/insectspecies.cgel",
+        "count": 1,
+        "sha256": "b29897d10345a3e6eb23ccbcb84249116842ff5615f0b41a9227f499ac979351"
+      },
+      {
+        "file": "datasets/oneoff/jamaican.cgel",
+        "count": 1,
+        "sha256": "a3ecbf5deb7f578ed0cf871bb2f57b11399c91a2bd29bfe37a3660d8125ad799"
+      },
+      {
+        "file": "datasets/oneoff/kamala.cgel",
+        "count": 1,
+        "sha256": "1073109a6ed7a8f3f7f613d2a4c1a364e54544d5e677f3b58c9361c1cb3fb30a"
+      },
+      {
+        "file": "datasets/oneoff/kindoffriend.cgel",
+        "count": 1,
+        "sha256": "7bf6cac3276615795cb618a096e96923b5f1a55cbd8d22aea368e390888111cb"
+      },
+      {
+        "file": "datasets/oneoff/leisure.cgel",
+        "count": 1,
+        "sha256": "e3fb61504ddd5984cbfd541f793c47a3e2214aa6508137e8fa06b6f076fe8b8e"
+      },
+      {
+        "file": "datasets/oneoff/lookaround.cgel",
+        "count": 1,
+        "sha256": "1df8fe8164758cecdec63f42bce44f8864bd993b02d78f7527f81405600d004e"
+      },
+      {
+        "file": "datasets/oneoff/lunged.cgel",
+        "count": 1,
+        "sha256": "669b117f1f719cea095c3a13f08e1b2f789d77bd15b21514eba55899f3ac614d"
+      },
+      {
+        "file": "datasets/oneoff/mutantfleas.cgel",
+        "count": 1,
+        "sha256": "697617f6777bcc934fb99056960021053d67a889c7d1be60ee65430e7bb4b903"
+      },
+      {
+        "file": "datasets/oneoff/newlife.cgel",
+        "count": 1,
+        "sha256": "524a5a66c14f83298b122d6ee69f54f1c15bb1a4c893294fc009b7d40e6a1470"
+      },
+      {
+        "file": "datasets/oneoff/oakland.cgel",
+        "count": 1,
+        "sha256": "66a529ab8eec9046c22f8504f443fb8b75e2ad43a1d61d94c3d53305a55ed98c"
+      },
+      {
+        "file": "datasets/oneoff/ranger.cgel",
+        "count": 1,
+        "sha256": "d95bfe155bcf6bd7e87e9ce441b6444c1c2e25030baadd8cfd93522615b9a938"
+      },
+      {
+        "file": "datasets/oneoff/schumer.cgel",
+        "count": 1,
+        "sha256": "9a89c061b2f69d61108a156b9326b0774cd09c137f8b9c88bbffb5025327e79f"
+      },
+      {
+        "file": "datasets/oneoff/studentdiscussion.cgel",
+        "count": 1,
+        "sha256": "336ac1d4407f9a8b4010e7ad9a9d654d7318232f77911b75825ea817aa81bc3c"
+      },
+      {
+        "file": "datasets/oneoff/swingingbed.cgel",
+        "count": 1,
+        "sha256": "893cc42a59a79fbb8068cb6099f99d109896b3a7f3b70df5aa95df747d60d210"
+      },
+      {
+        "file": "datasets/oneoff/uniform.cgel",
+        "count": 1,
+        "sha256": "509148324a8f5b7e5be02ffa7a0a0e4236e0d97e5a371535b8f632b274b1e31b"
+      },
+      {
+        "file": "datasets/oneoff/usc-acreage.cgel",
+        "count": 1,
+        "sha256": "fa62b20c248f24ca1ef375827d8bfe09290c7959b504f59ad6ee15d669934731"
+      },
+      {
+        "file": "datasets/oneoff/usc-rule2002a.cgel",
+        "count": 1,
+        "sha256": "24e0f339b4a5e785bd9ed894bfa436717d8c68f7ca4159aed42c48cc22f93aeb"
+      },
+      {
+        "file": "datasets/oneoff/usc34-1.cgel",
+        "count": 1,
+        "sha256": "00acc647a9029b499a929917bdfdbc6c2206b463c32067680cab9a498fb7f1fe"
+      },
+      {
+        "file": "datasets/oneoff/vaporization.cgel",
+        "count": 1,
+        "sha256": "67a401e5d5d899d8f56ccc4cba2df7e3f07c0598b5ede264ab8a3404e638ed2e"
+      },
+      {
+        "file": "datasets/oneoff/vichy.cgel",
+        "count": 1,
+        "sha256": "e7963e16b8f6cd80efeae60114b5b7b4bd6dc9d6c44f58f3b14e5720cc8efbc3"
+      },
+      {
+        "file": "datasets/oneoff/waistup.cgel",
+        "count": 1,
+        "sha256": "3f5a17e01b97a990d0077212fc703b2a9db1be212ab0f8fe0ebc8b2331df9233"
+      },
+      {
+        "file": "datasets/oneoff/west-wing-nasa.cgel",
+        "count": 1,
+        "sha256": "0d90d64f990d25d9c7742553333c4313c3c68ce9441fcdd573e4b41b1b31de26"
+      },
+      {
+        "file": "datasets/oneoff/whatcolorsocks.cgel",
+        "count": 1,
+        "sha256": "751648988c7541d99bd97625f4a6a76d78ad1bad905b0ce260b5641ca4728674"
+      },
+      {
+        "file": "datasets/oneoff/witkoff.cgel",
+        "count": 1,
+        "sha256": "b7af16dbd11f8cf816c49d8f4cb376e1f59dcad754815645eee40b7e436316e8"
+      },
+      {
+        "file": "datasets/oneoff/xkcd-garden-path.cgel",
+        "count": 1,
+        "sha256": "2393d7e9d54de38f80a1be8de3261b02c5d23f22450cb572e5ddf06d854bf633"
+      }
+    ],
+    "annotation_counts": {
+      "adjudicated": 55,
+      "manual": 165,
+      "trial": 37,
+      "ad_hoc": 42
+    },
+    "overlap_with_model_drafts_at_import": 239,
+    "distinct_sentence_count_at_import": 6348,
+    "transformation": {
+      "script": "../cgel-parse-benchmark/reclassify_infinitival_to.py",
+      "script_sha256": "69ecf8908e2020f51f72e8de25ba9c4cf6e4eea6d6e943f261249c51806cc4b5",
+      "description": "Reclassify infinitival to as an auxiliary head. Project an overt following predicate as a bare-infinitival clausal complement. Collapse the unary VP shell inherited from the fused Marker-Head analysis of stranded to.",
+      "trees_revised": 96,
+      "infinitival_to_reclassified": 115,
+      "prepositional_to_tokens": 50,
+      "flagged_occurrences": 0
+    },
+    "validation": {
+      "checks": [
+        "Canonical round-trip parse",
+        "Preserved source metadata, lexical and punctuation order, and gap coindexation",
+        "Completed pinned CGELBank validation on each imported tree",
+        "Treat the pinned validator's superfluous unary VP diagnostic as an error",
+        "Check DP complement function in numerical determiner PPs and nominal embellishment in named schedules."
+      ],
+      "trees_with_notices": 9,
+      "project_validator_difference": "The pinned upstream validator reports a DP-under-PP notice on each of the four revised numeral determiner PPs. The project checker requires DP in complement function for these analyses.",
+      "source_currency_order_variants": [
+        "cgelbank-newsgroup-groups.google.com_FOOLED_1bf9cdc5a4c2ac48_ENG_20050904_130400-0026",
+        "cgelbank-newsgroup-groups.google.com_alt.animals_0084bdc731bfc8d8_ENG_20040905_212000-0059",
+        "cgelbank-newsgroup-groups.google.com_alt.animals_0084bdc731bfc8d8_ENG_20040905_212000-0023"
+      ]
+    },
+    "project_convention_adjustments": [
+      {
+        "sent_id": "cgelbank-reviews-263909-0002",
+        "analysis": "The numeral DP functions as Comp of the preposition within the determiner PP."
+      },
+      {
+        "sent_id": "cgelbank-newsgroup-groups.google.com_INTPunderground_b2c62e87877e4a22_ENG_20050906_165900-0085",
+        "analysis": "The numeral DP functions as Comp of the preposition within the determiner PP."
+      },
+      {
+        "sent_id": "cgelbank-email-enronsent36_02-0008",
+        "analysis": "B is the head of Schedule B and Schedule is a nominal embellishment under the numeratives analysis."
+      },
+      {
+        "sent_id": "cgelbank-weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0022",
+        "analysis": "The numeral DP functions as Comp of the preposition within the determiner PP."
+      },
+      {
+        "sent_id": "cgelbank-ad_hoc-insectspecies-1",
+        "analysis": "The numeral DP functions as Comp of the preposition within the determiner PP."
+      },
+      {
+        "sent_id": "cgelbank-email-enronsent07_01-0061",
+        "analysis": "With takes a single AdjP+ complement. The adjective gone heads the AdjP and the price caps is its external complement."
+      },
+      {
+        "sent_id": "cgelbank-ad_hoc-newlife-1",
+        "analysis": "Reanalyse the absolute supplement as a past-participial clause. Their brains is its subject and badly corroded by drugs and organic food is its VP."
+      },
+      {
+        "sent_id": "cgelbank-weblog-blogspot.com_marketview_20050511222700_ENG_20050511_222700-0002",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-newsgroup-groups.google.com_eHolistic_2dd76f31ceb6bfe8_ENG_20050513_224200-0008",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-answers-20111108111010AASEk0S_ans-0008",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-newsgroup-groups.google.com_humanities.lit.authors.shakespeare_0018a7697318f71f_ENG_20031006_163200-0092",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-newsgroup-groups.google.com_INTPunderground_b2c62e87877e4a22_ENG_20050906_165900-0074",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-Tree IsThatWhatYouCall-0",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-Tree ThatsWhat-0",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-Tree WasDiscoveringThatICould-0",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-Tree AThirdWaveIsPreventable-0",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-Tree AsOneOfTheWomen-0",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-reviews-074896-0008",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-email-enronsent26_01-0028",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-reviews-206303-0004",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-twitter-etc-trial-0001",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-twitter-etc-trial-0005",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-ad_hoc-appetite-1",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-ad_hoc-atonement-1",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-ad_hoc-howstupid-1",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-ad_hoc-insectspecies-1",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-ad_hoc-leisure-1",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-ad_hoc-mutantfleas-1",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-ad_hoc-swingingbed-1",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-Title 34-1",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-ad_hoc-vichy-1",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      },
+      {
+        "sent_id": "cgelbank-ad_hoc-west-wing-nasa-1",
+        "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
+      }
+    ]
+  },
+  "oanc_modification": "Fused-Head Labs, 2026-12-07. Sentence excerpts with CGEL-style syntactic annotations.",
+  "snapshot_repairs": {}
+}
