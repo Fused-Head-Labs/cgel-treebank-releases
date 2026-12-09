@@ -3416,7 +3416,7 @@
                 :Head (P :t "there")))
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "yesterday" :p ":"))))
+                :Head (N :t "yesterday" :p ":"))))
     :Supplement (Coordination
         :Coordinate (Clause
             :Subj (NP
@@ -6360,7 +6360,7 @@
                 :Mod (NP
                     :Det (NP
                         :Head (Nom
-                            :Head (N_pro :t "yesterday")))
+                            :Head (N :t "yesterday")))
                     :Head (Nom
                         :Head (N :t "afternoon" :p ","))))))
     :Prenucleus (y / VP
@@ -14484,7 +14484,7 @@
                                                             :Obj (z / GAP))
                                                         :Mod (NP
                                                             :Head (Nom
-                                                                :Head (N_pro :t "tomorrow"))))))
+                                                                :Head (N :t "tomorrow"))))))
                                             :Mod (Clause_rel
                                                 :Marker (Sdr :t "that")
                                                 :Head (Clause_rel

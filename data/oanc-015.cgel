@@ -4947,7 +4947,7 @@
                                                 :PredComp (x / GAP)
                                                 :Mod (NP
                                                     :Head (Nom
-                                                        :Head (N_pro :t "today" :p ".")))))))))))))))
+                                                        :Head (N :t "today" :p ".")))))))))))))))
 
 # sent_id = llm-cgel-a2f600605e5a256ccb01
 # text = If the flap valve is opened, a wind will pass transiently from the left to the right box.
@@ -7251,7 +7251,7 @@
                                             :Head (V_aux :t "can")
                                             :Mod (NP
                                                 :Head (Nom
-                                                    :Head (N_pro :t "today")))
+                                                    :Head (N :t "today")))
                                             :Comp (Clause
                                                 :Head (VP
                                                     :Head (V :t "help" :xpos "VB")
@@ -17966,7 +17966,7 @@
                     :Obj (NP
                         :Det (NP
                             :Head (Nom
-                                :Head (N_pro :t "yesterday's")))
+                                :Head (N :t "yesterday's")))
                         :Head (Nom
                             :Head (N :t "paper" :p "(")))))))
     :Supplement (PP
@@ -26668,7 +26668,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Head (Coordination
         :Coordinate (Clause
             :Subj (NP
@@ -29099,7 +29099,7 @@
     :Coordinate (Clause
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today")))
+                :Head (N :t "today")))
         :Subj (NP
             :Head (Nom
                 :Head (N_pro :t "they")))
@@ -31628,7 +31628,7 @@
                                                                 :Head (N :t "belt")))
                                                         :Mod (NP
                                                             :Head (Nom
-                                                                :Head (N_pro :t "yesterday")))))))))))
+                                                                :Head (N :t "yesterday")))))))))))
                         :Head (VP
                             :Head (V :t "wore" :xpos "VBD")
                             :Obj (NP
@@ -31636,7 +31636,7 @@
                                     :Head (N_pro :t "it")))
                             :Mod (NP
                                 :Head (Nom
-                                    :Head (N_pro :t "today" :p "?"))))))))))
+                                    :Head (N :t "today" :p "?"))))))))))
 
 # sent_id = llm-cgel-0aae1d0f9ce2bdb75396
 # text = More than 10,000 American soldiers are deployed today in Afghanistan, joined by soldiers from NATO allies and Muslim states.
@@ -31674,7 +31674,7 @@
                     :Head (V :t "deployed" :xpos "VBN")
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "today")))
+                            :Head (N :t "today")))
                     :Mod (PP
                         :Head (P :t "in")
                         :Obj (NP
@@ -31820,7 +31820,7 @@
                     :Head (N :t "debate")))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "tonight" :p "."))))))
+                    :Head (N :t "tonight" :p "."))))))
 
 # sent_id = llm-cgel-ec985dc66920bf4886f3
 # text = On passports and visas provided by Haouari, see United States v.
@@ -42732,7 +42732,7 @@
     :Subj (NP
         :Det (NP
             :Head (Nom
-                :Head (N_pro :t "Yesterday's")))
+                :Head (N :t "Yesterday's")))
         :Head (Nom
             :Head (N :t "sideshow" :p "--"))
         :Supplement (Clause
@@ -42785,7 +42785,7 @@
                     :Head (N :t "papers"))))
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today")))
+                :Head (N :t "today")))
         :Mod (PP
             :Head (P :t "because")
             :Comp (Clause
@@ -50326,7 +50326,7 @@
                             :Head (Adj :t "obvious"))
                         :Mod (NP
                             :Head (Nom
-                                :Head (N_pro :t "today" :p ","))))))))
+                                :Head (N :t "today" :p ","))))))))
     :Subj (NP
         :Head (Nom
             :Head (N :t "Wanamaker")))
@@ -84812,7 +84812,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Mod (Nom
@@ -86333,7 +86333,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N :t "leather")))
@@ -86526,7 +86526,7 @@
                             :Head (N_pro :t "it"))))
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today")))))
+                        :Head (N :t "today")))))
         :Coordinate (Clause
             :Marker (Coordinator :t "or")
             :Head (Clause
@@ -92010,7 +92010,7 @@
                                                             :Head (V :t "seen" :xpos "VBN")
                                                             :Mod (NP
                                                                 :Head (Nom
-                                                                    :Head (N_pro :t "today")))
+                                                                    :Head (N :t "today")))
                                                             :Mod (PP
                                                                 :Head (P :t "among")
                                                                 :Obj (NP
@@ -92731,7 +92731,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Head (Clause
         :Mod (PP
             :Head (P :t "in")
@@ -96343,7 +96343,7 @@
             :Head (V :t "states" :xpos "VBZ" :p ",")))
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "today")))
+            :Head (N :t "today")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "there")))
@@ -112617,7 +112617,7 @@
                                     :Head (V :t "performed" :xpos "VBN")
                                     :Mod (NP
                                         :Head (Nom
-                                            :Head (N_pro :t "today")))
+                                            :Head (N :t "today")))
                                     :Mod (PP
                                         :Head (P :t "in")
                                         :Obj (NP
@@ -122555,7 +122555,7 @@
                                         :Head (V :t "grown" :xpos "VBN")
                                         :Mod (NP
                                             :Head (Nom
-                                                :Head (N_pro :t "today" :p "(")))
+                                                :Head (N :t "today" :p "(")))
                                         :Supplement (PP
                                             :Head (P :t "for")
                                             :Obj (Coordination

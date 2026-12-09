@@ -16872,8 +16872,9 @@
                 :Obj (NP
                     :Head (Nom
                         :Head (N :t "people")
-                        :Mod (AdvP
-                            :Head (Adv :t "today" :p "."))))))))
+                        :Mod (NP
+                            :Head (Nom
+                                :Head (N :t "today" :p ".")))))))))
 
 # sent_id = llm-cgel-cbbc3a877c5035b21420
 # text = While the four core Hamburg cell members were in Afghanistan, their associates back in Hamburg handled their affairs so that their trip could be kept secret.
@@ -27297,8 +27298,9 @@
                                 :Head (V :t "test" :p "—")
                                 :Obj (x / GAP))))))))
     :Coordinate (Clause
-        :Mod (AdvP
-            :Head (Adv :t "today"))
+        :Mod (NP
+            :Head (Nom
+                :Head (N :t "today")))
         :Subj (NP
             :Head (Nom
                 :Head (N_pro :t "it")))
@@ -30827,8 +30829,9 @@
                                         :Head (Nom
                                             :Head (N :t "alibi" :p "--"))
                                         :Supplement (Clause
-                                            :Mod (AdvP
-                                                :Head (Adv :t "today"))
+                                            :Mod (NP
+                                                :Head (Nom
+                                                    :Head (N :t "today")))
                                             :Head (VP
                                                 :Head (V :t "called")
                                                 :PredComp (NP
@@ -51506,8 +51509,9 @@
                     :Head (Nom
                         :Flat (N :t "United")
                         :Flat (N :t "States"))))
-            :Mod (AdvP
-                :Head (Adv :t "today"))))
+            :Mod (NP
+                :Head (Nom
+                    :Head (N :t "today")))))
     :Head (VP
         :Head (V_aux :t "is")
         :PredComp (Coordination
@@ -65280,7 +65284,7 @@
     :Head (Clause
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "Today")))
+                :Head (N :t "Today")))
         :Head (Clause
             :Subj (NP
                 :Head (Nom
@@ -77283,7 +77287,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N :t "agencies")))
@@ -77636,7 +77640,7 @@
                 :Det (NP
                     :Det (NP
                         :Head (Nom
-                            :Head (N_pro :t "Today's")))
+                            :Head (N :t "Today's")))
                     :Head (Nom
                         :Head (N :t "Papers'")))
                 :Head (Nom
@@ -77694,7 +77698,7 @@
     :Coordinate (Clause
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "Today" :p ",")))
+                :Head (N :t "Today" :p ",")))
         :Subj (NP
             :Det (DP
                 :Head (D :t "the"))
@@ -83045,8 +83049,9 @@
 # draft_wire_format = depth_rows
 # validator_notices = 2
 (Clause
-    :Mod (AdvP
-        :Head (Adv :t "Today"))
+    :Mod (NP
+        :Head (Nom
+            :Head (N :t "Today")))
     :Supplement (AdvP
         :Head (Adv :t "however" :p ","))
     :Subj (NP
@@ -89400,7 +89405,7 @@
                 :Head (N :t "nationalists"))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today")))))
+                    :Head (N :t "today")))))
     :Head (VP
         :Head (V_aux :t "are")
         :PredComp (AdjP
@@ -100486,7 +100491,7 @@
         :Head (V :t "exists" :xpos "VBZ")
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today")))
+                :Head (N :t "today")))
         :Mod (AdvP
             :Mod (AdvP
                 :Head (Adv :t "not"))
@@ -103874,7 +103879,7 @@
         :Head (Clause
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today")))
+                    :Head (N :t "today")))
             :Subj (NP
                 :Head (Nom
                     :Head (N :t "demand")))
@@ -107120,7 +107125,7 @@
                         :Head (N :t "choice"))))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today" :p ",")))))
+                    :Head (N :t "today" :p ",")))))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "it")))
@@ -113697,8 +113702,9 @@
     :Coordinate (Clause
         :Marker (Coordinator :t "and")
         :Head (Clause
-            :Mod (AdvP
-                :Head (Adv :t "today"))
+            :Mod (NP
+                :Head (Nom
+                    :Head (N :t "today")))
             :Subj (NP
                 :Head (Nom
                     :Head (N_pro :t "they")))
@@ -131044,8 +131050,9 @@
 # draft_wire_format = depth_rows
 # validator_notices = 3
 (Clause
-    :Mod (AdvP
-        :Head (Adv :t "Today"))
+    :Mod (NP
+        :Head (Nom
+            :Head (N :t "Today")))
     :Subj (NP
         :Head (Nom
             :Compounding (N :t "Kannur")
@@ -131761,8 +131768,9 @@
                                                         :Head (V_aux :t "are")
                                                         :PredComp (AdjP
                                                             :Head (Adj :t "alive"))
-                                                        :Mod (AdvP
-                                                            :Head (Adv :t "today" :p "."))))))))))))))))
+                                                        :Mod (NP
+                                                            :Head (Nom
+                                                                :Head (N :t "today" :p ".")))))))))))))))))
 
 # sent_id = llm-cgel-fc97e4f1b5823e01b31b
 # text = The complete sequences of cDNAs from mouse, rat and humans were extracted from GenBank.
@@ -133058,8 +133066,9 @@
                         :Mod (Clause
                             :Head (VP
                                 :Head (V :t "balanced" :xpos "VBN")
-                                :Mod (AdvP
-                                    :Head (Adv :t "today"))
+                                :Mod (NP
+                                    :Head (Nom
+                                        :Head (N :t "today")))
                                 :Comp (PP
                                     :Head (P :t "by")
                                     :Obj (NP

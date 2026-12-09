@@ -13,13 +13,13 @@ from pathlib import Path
 import string
 
 from check_trees import (
-    CGELBANK, ERRORS, adverbial_preposition_head, analytic_comparative_modifier, descendants, direct_relative_subject,
+    CGELBANK, ERRORS, adverbial_preposition_head, analytic_comparative_modifier, deictic_temporal_noun, descendants, direct_relative_subject,
     fronted_auxiliaries_without_gap,
     load_parser, marked_clause_body, measured_amount_inside_pp, node_surface, normalize,
     partitive_complement_inside_dp, patterns,
     prepositional_adverb_head, pronominal_demonstrative_of,
     preposition_heads, relative_links_to_host, relative_links_to_that, split_a_few, surface_matches,
-    temporal_pronoun_head, that_relative_missing_subject,
+    temporal_non_nominal_head, that_relative_missing_subject,
     vp_label_over_coordinates, vp_wrapper, wh_determinative_tagged_pronoun,
 )
 
@@ -696,6 +696,28 @@ def normalize_wh_determinatives(tree):
     return len(candidates)
 
 
+def normalize_temporal_nouns(tree):
+    changes = Counter()
+    for index in list(tree.tokens):
+        node = tree.tokens[index]
+        if node.constituent == "N_pro" and deictic_temporal_noun(node):
+            node.constituent = "N"
+            changes["deictic_temporal_noun"] += 1
+        head = temporal_non_nominal_head(tree, index)
+        if head is not None:
+            nominal = max(tree.tokens) + 1
+            rule = {"AdvP": "temporal_adverb_to_np", "PP": "temporal_preposition_to_np"}[node.constituent]
+            node.constituent = "NP"
+            tree.tokens[head].constituent = "N"
+            tree.add_token(None, "Head", "Nom", nominal, index)
+            tree.children[index] = [nominal if child == head else child for child in tree.children[index]
+                                    if child != nominal]
+            tree.children[nominal] = [head]
+            tree.tokens[head].head = nominal
+            changes[rule] += 1
+    return changes
+
+
 def repair(parser, block, counts, approved):
     tree = read_tree(parser, block)
     before = Counter(rule for rule, _ in patterns(tree) if rule in ERRORS)
@@ -741,17 +763,7 @@ def repair(parser, block, counts, approved):
             if join_split_clause_head(tree, index) or flatten_wrapped_adjunct(tree, index):
                 changes["split_clause_head"] += 1
     if "temporal-pronoun" in approved:
-        for index in list(tree.tokens):
-            head = temporal_pronoun_head(tree, index)
-            if head is not None:
-                nominal = max(tree.tokens) + 1
-                tree.tokens[index].constituent = "NP"
-                tree.tokens[head].constituent = "N_pro"
-                tree.add_token(None, "Head", "Nom", nominal, index)
-                tree.children[index] = [nominal]
-                tree.children[nominal] = [head]
-                tree.tokens[head].head = nominal
-                changes["temporal_pronoun"] += 1
+        changes.update(normalize_temporal_nouns(tree))
     if "comparative-degree" in approved:
         for index in tree.tokens:
             parts = analytic_comparative_modifier(tree, index)

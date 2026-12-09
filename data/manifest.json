@@ -1,96 +1,176 @@
 {
   "name": "Fused-Head Labs CGEL treebank",
   "schema_version": 1,
-  "snapshot_commit": "6a4bc0abb49ce3ce86a3770e5fe71d1f16f2d5f8",
-  "upstream_manifest_sha256": "7a97d2c655bfe07019367f8e4e128678325fecbafbbcee6ab0f3e594cc6e5a6e",
-  "drafts": 51288,
+  "snapshot_commit": "d6275a8fb76ea51e3bb39062c853a061f1facfba",
+  "upstream_manifest_sha256": "e8c5419533227cb830e1a27d8a063cf268ef6c57bed85ba608e6112d7598ab68",
+  "drafts": 91288,
   "draft_source_counts": {
     "ewt": 9243,
     "cgelbank": 235,
     "gum": 6899,
-    "oanc": 34911
+    "oanc": 74911
   },
   "cgelbank_references": 299,
   "files": {
     "cgelbank-001.cgel": {
       "tree_count": 235,
-      "sha256": "ed566ae470ee93a54029b672805472bab34959dc427eb27a20dbe9cc2ac7cd67"
+      "sha256": "b5f3cc2ecc3930bc0e51f89c841962002de8af34946c3722a7a6f18061b80116"
     },
     "oanc-001.cgel": {
       "tree_count": 2000,
-      "sha256": "068d9bac3fe9a792862c8a5db31a86deb9d3a2c91197945f309965461378330d"
+      "sha256": "249e413f30c1794d8f4eeca592a1a9ed8167187eb7f5beaa137bb4a23f742cfc"
     },
     "oanc-002.cgel": {
       "tree_count": 2000,
-      "sha256": "c2e9c083f50c2431c77eb0128fd5fc28d13f540d4b99f3e9cc6fdc28206b826f"
+      "sha256": "7497971b18e45c672c23a6667d850e85e275d79e57bdf69d9f2ae2d1bf95a42b"
     },
     "oanc-003.cgel": {
       "tree_count": 2000,
-      "sha256": "8140dc0734923db8e22e7f58941d4ea008ade9c2c06f20559aa25336b6043690"
+      "sha256": "4ab26a5083cdd241f4e391ec7bfbddf72e12d53d47d82d29db5db3a7a13d5de2"
     },
     "oanc-004.cgel": {
       "tree_count": 2000,
-      "sha256": "85114b76b1c846885db5fb856bdbecd6a777221e9f3eb8c7ff16158c3509094f"
+      "sha256": "c2b435b178a4f0a7727574468648c4b8caf386eb081ad11b3026333ced5d03e1"
     },
     "oanc-005.cgel": {
       "tree_count": 2000,
-      "sha256": "fc31539c2d531414b2a5f6483a4db633ab0aadc9883f3e2dae194aa4093fdd3b"
+      "sha256": "d8f9844365d0c888976e9186f2c2b55b16ddf11968785035eb8a780d28217ee7"
     },
     "oanc-006.cgel": {
       "tree_count": 2000,
-      "sha256": "e767e3097f7b6e0a4c4809f071a3786ebb2c88eb73b4ef726ae050677e448a70"
+      "sha256": "7ff76616c264b01b664882892e8b355e37558befb5dcc6aca790f58bbdb92643"
     },
     "oanc-007.cgel": {
       "tree_count": 2000,
-      "sha256": "b3b29ce8289e2a7d1aa2dc379b2fcafbf4da692229503e12db93074b8f8c3e66"
+      "sha256": "0e60b9570bc15d0932a45c37b7f9761fbce45d5ae5b4934405e101fc6adc8f9b"
     },
     "oanc-008.cgel": {
       "tree_count": 2000,
-      "sha256": "25035baf1729d20ff525a74c80c5b688b7526b47a440e6c03073efad250b1bae"
+      "sha256": "99d2b20fd593ca1c4ad8f3f36519cb0b2d3c4ab29bf8b7907f74962b3a17401e"
     },
     "oanc-009.cgel": {
       "tree_count": 2000,
-      "sha256": "042dafbd49174dd9b4e941ee3054ef525ea1a0859c14f16d7300ab7f0d7ff99b"
+      "sha256": "130a5a58040d0a00edf2ad5f868cc215c815bbf8ed4f72cd1810ac528d70cc8b"
     },
     "oanc-010.cgel": {
       "tree_count": 2000,
-      "sha256": "f9db1635ca24c967f8f4b60fa0e7373f496e2f355a8575621009e95103e3cc07"
+      "sha256": "8627f518c171b6b03bea0ef18222d4a59037c3aa5feacf5c69832b703fd07c0a"
     },
     "oanc-011.cgel": {
       "tree_count": 2000,
-      "sha256": "b3a0e82bc446693f425ba697b5a1600b812946cbc5c6258d10130fccbf5f61fa"
+      "sha256": "958c65b840938e7ecd2b88c98e8d37280b1e23e794f03357ed4cde39ce8e2d04"
     },
     "oanc-012.cgel": {
       "tree_count": 2000,
-      "sha256": "b0524ce4f32812714ac869fb827e2b25d8d0daab0283ed2b1b425535d5137a23"
+      "sha256": "f88d31769d293a975aaafb9053f73fb50d0f867f72648fc382e37d27707c5a86"
     },
     "oanc-013.cgel": {
       "tree_count": 2000,
-      "sha256": "2eab5dbc186a3cb71f3e18769b1a145670ccacc0c6af83ec7d670f1e007510b9"
+      "sha256": "a2766e98a7b187604722705625716c9dec41d6012ffe23ec018c769adb13a20a"
     },
     "oanc-014.cgel": {
       "tree_count": 2000,
-      "sha256": "a8617edc2486b5c77a79542528e2417080b754a1fdfc2736b2d54fdbde1916fe"
+      "sha256": "1340647b1d42602d6ab066a917acf95ec3faaf705cd2aec82a9213a8d5578422"
     },
     "oanc-015.cgel": {
       "tree_count": 2000,
-      "sha256": "854f0c4a17aa85d5de7a732d0b0d65ae96090372fa656db7fbedac66bcbbf252"
+      "sha256": "023b2843da66c882b21f8998279baceb645ce32134ba0b5d9a2ab4f10a26c43c"
     },
     "oanc-016.cgel": {
       "tree_count": 2000,
-      "sha256": "f3a9e6a3c81c6c659f46b9674062e06518a3d49dbb9e2083a4bc60a1c0fd57bf"
+      "sha256": "db297aab456a52f07dc4d16fd57a34bae98b643ecc4cb48ba1534ce572b3c38b"
     },
     "oanc-017.cgel": {
       "tree_count": 2000,
       "sha256": "08aaa7c0edf3e99a57a02d44fdbddeae69476b15e2e09bc6cdf9e0fe0d18f6b6"
     },
     "oanc-018.cgel": {
+      "tree_count": 2000,
+      "sha256": "6662d2494882ae0990e86fcdf2e3b54f8849cd1963a0716cdf5ade8858ccf6bd"
+    },
+    "oanc-019.cgel": {
+      "tree_count": 2000,
+      "sha256": "c1b50c7ad2bf01ca4a4d34d35402f09416b2cf84299d41f52bfaeeb2d9556c35"
+    },
+    "oanc-020.cgel": {
+      "tree_count": 2000,
+      "sha256": "ddc1532d4382849ef17b9b05e71dd30e5b51fa6cae362521e1ab8bdcca93d183"
+    },
+    "oanc-021.cgel": {
+      "tree_count": 2000,
+      "sha256": "1e0d9a5cbc52c07d103d0c8d5996f208277bd0ef81bb855bb0c2c06d52ef07d9"
+    },
+    "oanc-022.cgel": {
+      "tree_count": 2000,
+      "sha256": "64bf0a830a4eccfcc34dcd17e23ad406b2e4f2f13d16a245f41e3f56465bca75"
+    },
+    "oanc-023.cgel": {
+      "tree_count": 2000,
+      "sha256": "d9ee99d59b7e1a0d2e7aeddfac4f0933204ccb3389829ab04bef967360cc3426"
+    },
+    "oanc-024.cgel": {
+      "tree_count": 2000,
+      "sha256": "c3e33a58328d5027114b8b44269402cc6f155eed484aedb0db7fef07ef928feb"
+    },
+    "oanc-025.cgel": {
+      "tree_count": 2000,
+      "sha256": "28304f68c9ae4239047be4e78e2f25f6b4aa813df750bb43844c3d0bbb438057"
+    },
+    "oanc-026.cgel": {
+      "tree_count": 2000,
+      "sha256": "b50ea07c162393499af1db0962649a7ea2c5f23840942a01cfca99d4e303a449"
+    },
+    "oanc-027.cgel": {
+      "tree_count": 2000,
+      "sha256": "5e59accec943b8e76fe706db7bcad535ebe90cb7836e67c7d260c22ccc083c09"
+    },
+    "oanc-028.cgel": {
+      "tree_count": 2000,
+      "sha256": "0b59e00eb67d8f0f1ddd8e0590b31c87466023f644a63eb1f700366dbe722023"
+    },
+    "oanc-029.cgel": {
+      "tree_count": 2000,
+      "sha256": "1794cf96a87b700e763fcf9c70844c71ab9bc759de8609288a8f60af3061b5dd"
+    },
+    "oanc-030.cgel": {
+      "tree_count": 2000,
+      "sha256": "f663485988edf11a626f822743ad00a5262c64e83b6776128686e7636ce92961"
+    },
+    "oanc-031.cgel": {
+      "tree_count": 2000,
+      "sha256": "56ea92db3c3225177334f9e1858ab53f8e6393dd5eeeb5e0b15b0fb25b2472d5"
+    },
+    "oanc-032.cgel": {
+      "tree_count": 2000,
+      "sha256": "b41337e467438ad0208231e1016d42ba2aae1a5b72e3580a9b3a5af13dc09a88"
+    },
+    "oanc-033.cgel": {
+      "tree_count": 2000,
+      "sha256": "6ad2980c8ef4d3242d809cf5521d5ec1392d91c642c655819fe1ec0aa2d061b0"
+    },
+    "oanc-034.cgel": {
+      "tree_count": 2000,
+      "sha256": "d9a4439c846e05e19792926ee9e72a2754937d264afa784f145c936e0b5ebe5d"
+    },
+    "oanc-035.cgel": {
+      "tree_count": 2000,
+      "sha256": "5456a2cae77dd6dae5c2d229765dac113ed903ccc735d332ddff39d521ea0603"
+    },
+    "oanc-036.cgel": {
+      "tree_count": 2000,
+      "sha256": "bea5b23d138c0c8cfcccbd70d39bcc6af93c1e291eaf77b52051140cf93812eb"
+    },
+    "oanc-037.cgel": {
+      "tree_count": 2000,
+      "sha256": "5171c3761c847f805c50ee808c56f4bced68fd5194e05da787f874ffc7f4e136"
+    },
+    "oanc-038.cgel": {
       "tree_count": 911,
-      "sha256": "31064e040ac68d8e23804e0e64b91bcc5939fb3ea14b758082b429009015f923"
+      "sha256": "80de25eda0025afae649f0372566fd678a7207c7a0ec74baa4bf9bdcf04dca11"
     },
     "cgelbank.cgel": {
       "tree_count": 299,
-      "sha256": "5197640cb11c8c6cd1d503512f6423027bcbb744cd6283f42105c9de66fdb852"
+      "sha256": "a6fe9648f60b9983e79ceeace931e0dd71e7ff6b37245fab7ff78a7b5e58045b"
     }
   },
   "source_linked_files": {
@@ -100,7 +180,7 @@
     },
     "ewt-002.jsonl": {
       "tree_count": 2000,
-      "sha256": "515f2c7bedfad023278b9d605898e0177dcbcec3bb676dcb7fdc019b68eb9e52"
+      "sha256": "5bd280a00ff2c77c7e719b25c96a6ae385693f1b60d9e1ff9bbf01b51f14ad28"
     },
     "ewt-003.jsonl": {
       "tree_count": 2000,
@@ -108,27 +188,27 @@
     },
     "ewt-004.jsonl": {
       "tree_count": 2000,
-      "sha256": "c9b1ff8e0d3018852b6e3ab5e7c82b89b7aba17f40a55f535b34c3e922bb20dd"
+      "sha256": "3b20e115bcc571a3a7c36557801100f01fdf2eb05ff75ca3d0a4325c00ffd610"
     },
     "gum-001.jsonl": {
       "tree_count": 2000,
-      "sha256": "2ef8eb76052f9bf4ca61e261ae129f51297d2f326e1942d48c55386ac9d5d63f"
+      "sha256": "51e361dd057873c65409394199a93f43f3f1415c46ea7b7a4090d6b03cc9925b"
     },
     "ewt-005.jsonl": {
       "tree_count": 1243,
-      "sha256": "4b85510f08145b1fd7719d507476a2d30ca7d3fead56b90cb6190d0db3ebe3c8"
+      "sha256": "9f8a4bc70719eae664740ff60a1c092e037766de8318a5836ae25a708b7d97d0"
     },
     "gum-002.jsonl": {
       "tree_count": 2000,
-      "sha256": "cb11ee60578cfb7b4931eb7efd84a22c3aba3eba8629bd3e71b61b9b42e00447"
+      "sha256": "ee03fb445aef70976abee381a97e0342372ccbfec733c212b9925a41d5f13dc7"
     },
     "gum-003.jsonl": {
       "tree_count": 2000,
-      "sha256": "10ef6679d729650c63dfdc6b8199fa7c24e78bbe594bb3585cd72875ee137444"
+      "sha256": "8d159f5d768146c213e2eceb78d31deea6a822b1f252cc8c649998c4358bafe9"
     },
     "gum-004.jsonl": {
       "tree_count": 899,
-      "sha256": "3240749b7e9f4f6e0f2cfdcdfef9c09eba9b2453f09ad34ea20e95aad1f19af5"
+      "sha256": "ea12b80a35b389494745bbb89142176f8a03b74b732532f4efbe2353dc4b58d5"
     }
   },
   "source_sentence_releases": {
@@ -574,8 +654,17 @@
         "sent_id": "cgelbank-ad_hoc-west-wing-nasa-1",
         "analysis": "Nominal uses of what and which are D. With no overt nominal head, DP functions as Det-Head."
       }
-    ]
+    ],
+    "deictic_temporal_nouns": {
+      "policy": "Yesterday, today, tonight and tomorrow are deictic temporal nouns.",
+      "source_revision": "d0a2c2d8c522b23d5aa879fc9cb94948f4285b2c",
+      "revised_sent_ids": [
+        "cgelbank-reviews-083459-0002",
+        "cgelbank-email-enronsent13_01-0092",
+        "cgelbank-twitter-etc-trial-0003"
+      ]
+    }
   },
-  "oanc_modification": "Fused-Head Labs, 2026-12-07. Sentence excerpts with CGEL-style syntactic annotations.",
+  "oanc_modification": "Fused-Head Labs, 2026-12-09. Sentence excerpts with CGEL-style syntactic annotations.",
   "snapshot_repairs": {}
 }

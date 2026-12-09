@@ -7382,7 +7382,7 @@
                                                                                     :Head (Adv :t "ahead"))
                                                                                 :Mod (NP
                                                                                     :Head (Nom
-                                                                                        :Head (N_pro :t "today" :p "?")))))))))))
+                                                                                        :Head (N :t "today" :p "?")))))))))))
                                                 :Mod (y / GAP)))))))))))))
 
 # sent_id = llm-cgel-212068e0d4f7846d928e
@@ -8895,7 +8895,7 @@
                                         :Head (D :t "more"))))))
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "today" :p "."))))))))
+                            :Head (N :t "today" :p "."))))))))
 
 # sent_id = llm-cgel-0cb78b5f2a17c3d9430e
 # text = We are sure we were not unique in hearing this call; with how many others had he shared his vision?
@@ -27451,7 +27451,7 @@
 (Clause
     :Supplement (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N :t "English" :p ","))
@@ -29373,7 +29373,7 @@
                                     :Head (N_pro :t "me")))
                             :Mod (NP
                                 :Head (Nom
-                                    :Head (N_pro :t "tonight" :p ",")))))
+                                    :Head (N :t "tonight" :p ",")))))
                     :Coordinate (Clause
                         :Marker (Coordinator :t "and")
                         :Head (Clause
@@ -29695,7 +29695,7 @@
                         :Head (N :t "time")))
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today" :p ","))))))
+                        :Head (N :t "today" :p ","))))))
     :Mod (PP
         :Head (P :t "as")
         :Comp (Coordination
@@ -38487,7 +38487,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Subj (NP
         :Det (DP
             :Head (D :t "the"))
@@ -52749,7 +52749,7 @@
                     :Head (V_aux :t "are")
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "today" :p "."))))))))
+                            :Head (N :t "today" :p "."))))))))
 
 # sent_id = llm-cgel-e6caa513247437014ffe
 # text = Radio City became the most famous theater in the country, the Rockettes the most famous chorus line, “live from Radio City” the most famous dateline.
@@ -54618,7 +54618,7 @@
                         :Head (V :t "seems")
                         :Mod (NP
                             :Head (Nom
-                                :Head (N_pro :t "today" :p ",")))))))
+                                :Head (N :t "today" :p ",")))))))
         :Supplement (AdvP
             :Head (Adv :t "however" :p ","))
         :Subj (NP
@@ -63932,7 +63932,7 @@
                 :Head (V :t "standing" :xpos "VBG")
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today")))
+                        :Head (N :t "today")))
                 :Mod (PP
                     :Head (P :t "in")
                     :Obj (NP
@@ -64246,7 +64246,7 @@
                                     :Head (N :t "performance")
                                     :Mod (NP
                                         :Head (Nom
-                                            :Head (N_pro :t "today" :p "—"))))))))
+                                            :Head (N :t "today" :p "—"))))))))
                 :Coordinate (NP
                     :Marker (Coordinator :t "not")
                     :Head (Nom
@@ -64467,7 +64467,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "it")))
@@ -67452,7 +67452,7 @@
             :Head (Adv :t "there"))
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today" :p ".")))))
+                :Head (N :t "today" :p ".")))))
 
 # sent_id = llm-cgel-b2303476557d63ae8a1e
 # text = The “strong anthropic principle” goes further indeed, too far and posits that, for mysterious reasons, the universe is contrived such that life must arise to observe it and wonder at it.
@@ -85988,7 +85988,7 @@
             :Head (Adj :t "testable"))
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today")))
+                :Head (N :t "today")))
         :Mod (Clause
             :Head (VP
                 :Head (V :t "using" :xpos "VBG" :p ",")
@@ -87347,7 +87347,7 @@
                 :Head (Adj :t "unanimous"))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today" :p ":")))))
+                    :Head (N :t "today" :p ":")))))
     :Supplement (Clause
         :Subj (NP
             :Det (DP
@@ -111292,7 +111292,7 @@
 (Clause
     :Supplement (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "it")))
@@ -119552,7 +119552,7 @@
 (Clause
     :Supplement (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (Coordination
         :Coordinate (NP
             :Det (DP
@@ -128505,8 +128505,9 @@
 # draft_wire_format = depth_rows
 # validator_notices = 4
 (Clause
-    :Mod (AdvP
-        :Head (Adv :t "Today" :p ","))
+    :Mod (NP
+        :Head (Nom
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N :t "hundreds")
@@ -132031,8 +132032,9 @@
                 :Mod (AdjP
                     :Head (Adj :t "100,000-metric-ton"))
                 :Head (N :t "catch")
-                :Mod (AdvP
-                    :Head (Adv :t "today" :p "."))))))
+                :Mod (NP
+                    :Head (Nom
+                        :Head (N :t "today" :p ".")))))))
 
 # sent_id = llm-cgel-12d571fbfe66134d8854
 # text = As the wall of water crashed toward the beach, many birds and animals reacted more quickly than humans.

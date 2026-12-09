@@ -51624,8 +51624,9 @@
 # validator_notices = 2
 (Coordination
     :Coordinate (Clause
-        :Mod (PP
-            :Head (P :t "Today"))
+        :Mod (NP
+            :Head (Nom
+                :Head (N :t "Today")))
         :Head (Clause
             :Subj (NP
                 :Det (DP

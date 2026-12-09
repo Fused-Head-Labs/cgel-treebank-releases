@@ -4511,7 +4511,7 @@
             :Head (N :t "companies")))
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "today")))
+            :Head (N :t "today")))
     :Head (VP
         :Head (V_aux :t "are")
         :PredComp (PP
@@ -31520,7 +31520,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p "“")))
+            :Head (N :t "Today" :p "“")))
     :Subj (NP
         :Det (NP
             :Head (Nom
@@ -32573,7 +32573,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "you")))
@@ -38695,7 +38695,7 @@
                             :Obj (x / GAP)
                             :Mod (NP
                                 :Head (Nom
-                                    :Head (N_pro :t "today")))))))))
+                                    :Head (N :t "today")))))))))
     :Head (VP
         :Head (V_aux :t "was")
         :Comp (Clause
@@ -59431,7 +59431,7 @@
                         :Head (V :t "seen" :xpos "VBN")
                         :Mod (NP
                             :Head (Nom
-                                :Head (N_pro :t "today")))
+                                :Head (N :t "today")))
                         :Mod (PP
                             :Head (P :t "throughout")
                             :Obj (NP
@@ -108196,7 +108196,7 @@
 (Clause
     :Supplement (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N :t "funding")
@@ -108658,7 +108658,7 @@
                     :Head (N :t "use")))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today"))))
+                    :Head (N :t "today"))))
         :Coordinate (VP
             :Marker (Coordinator :t "but")
             :Head (V_aux :t "are")
@@ -111761,7 +111761,7 @@
     :Head (VP
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today")))
+                :Head (N :t "today")))
         :Head (V :t "subscribe")
         :Comp (PP
             :Head (P :t "to")
@@ -121293,7 +121293,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "there")))
@@ -122498,7 +122498,7 @@
         :Head (V_aux :t "is")
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today")))
+                :Head (N :t "today")))
         :PredComp (NP
             :Det (DP
                 :Head (D :t "a"))
@@ -122992,7 +122992,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "it")))
@@ -123723,7 +123723,7 @@
                                                 :Obj (x / GAP)
                                                 :Mod (NP
                                                     :Head (Nom
-                                                        :Head (N_pro :t "today" :p ".")))))))))))))))
+                                                        :Head (N :t "today" :p ".")))))))))))))))
 
 # sent_id = llm-cgel-fd51bd1b15bffc1256ea
 # text = When such an image is found, thousands of people, whether in Mexico or the United States, flock to see and pray before the image.

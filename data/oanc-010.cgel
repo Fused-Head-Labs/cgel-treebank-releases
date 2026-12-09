@@ -16857,7 +16857,7 @@
                                                 :Head (V :t "retained" :xpos "VBN")
                                                 :Mod (NP
                                                     :Head (Nom
-                                                        :Head (N_pro :t "today")))
+                                                        :Head (N :t "today")))
                                                 :Mod (PP
                                                     :Head (P :t "in")
                                                     :Obj (NP
@@ -31873,7 +31873,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Subj (NP
         :Det (DP
             :Head (D :t "many"))
@@ -41820,7 +41820,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "it")))
@@ -50685,7 +50685,7 @@
     :Head (Clause
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today")))
+                :Head (N :t "today")))
         :Head (Clause
             :Subj (NP
                 :Head (Nom
@@ -63704,7 +63704,7 @@
                                                                 :Head (VP
                                                                     :Mod (NP
                                                                         :Head (Nom
-                                                                            :Head (N_pro :t "today")))
+                                                                            :Head (N :t "today")))
                                                                     :Head (V :t "recognized" :xpos "VBN")
                                                                     :Mod (AdvP
                                                                         :Head (Adv :t "nationally"))
@@ -85283,7 +85283,7 @@
                                 :Head (V :t "do" :xpos "VB"))))))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "yesterday" :p ":")))))
+                    :Head (N :t "yesterday" :p ":")))))
     :Supplement (Clause
         :Head (VP
             :Head (V :t "Release" :xpos "VB")
@@ -93830,7 +93830,7 @@
                             :Head (N :t "business"))))
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today" :p ".")))))))
+                        :Head (N :t "today" :p ".")))))))
 
 # sent_id = llm-cgel-9ea4234c7f7a4b855509
 # text = When Sonja the “child” continued her screaming and crying, Meredith stated more insistently, “Mommy, say, ‘No cookies!
@@ -98538,7 +98538,7 @@
                                             :Head (V :t "standing" :xpos "VBG")
                                             :Mod (NP
                                                 :Head (Nom
-                                                    :Head (N_pro :t "today" :p ",")))))))))))))
+                                                    :Head (N :t "today" :p ",")))))))))))))
     :Coordinate (Clause
         :Marker (Coordinator :t "and")
         :Head (Clause
@@ -105479,7 +105479,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Head (Clause
         :Subj (NP
             :Head (Nom
@@ -107313,7 +107313,7 @@
                                     :Head (N :t "use"))))
                         :Mod (NP
                             :Head (Nom
-                                :Head (N_pro :t "today" :p ".")))))))))
+                                :Head (N :t "today" :p ".")))))))))
 
 # sent_id = llm-cgel-33fc176ad975fec7aed8
 # text = The law’s forbidding the act makes it more thrilling.
@@ -116822,7 +116822,7 @@
                                                                     :Head (N :t "Clinton"))))
                                                         :Mod (NP
                                                             :Head (Nom
-                                                                :Head (N_pro :t "today" :p "?")))))))))))))))))
+                                                                :Head (N :t "today" :p "?")))))))))))))))))
 
 # sent_id = llm-cgel-156b5a91982d9466dd60
 # text = With respect to challenges at the local level, conferees discussed the need for programs to create cultures that address more complex issues (for example, mental health and race issues).
@@ -118425,7 +118425,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Subj (NP
         :Det (DP
             :Head (D :t "some"))
@@ -129215,7 +129215,7 @@
                                                 :Head (P :t "of")
                                                 :Obj (NP
                                                     :Head (Nom
-                                                        :Head (N_pro :t "today" :p ".")))))))))))))))
+                                                        :Head (N :t "today" :p ".")))))))))))))))
 
 # sent_id = llm-cgel-96216911ae39a9e2067c
 # text = So too I jump to the tentative definition, “An autonomous agent is a system able to reproduce itself and carry out one or more thermodynamic work cycles.”
@@ -129704,7 +129704,7 @@
                             :Head (N :t "wynds"))))))
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today" :p ","))))
+                :Head (N :t "today" :p ","))))
     :Supplement (PP
         :Mod (AdvP
             :Head (Adv :t "especially"))

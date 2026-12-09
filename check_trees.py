@@ -30,13 +30,13 @@ ERRORS = {
     "preposition_requires_phrase_complement", "with_advp_plus_complement",
     "invalid_clause_analogue", "misplaced_clause_analogue_member", "clause_head_is_clause_analogue",
     "invalid_displaced_marker_gap", "displaced_marker_without_gap",
-    "wh_determinative_tagged_pronoun",
+    "wh_determinative_tagged_pronoun", "deictic_temporal_noun_as_pronoun",
 }
 PLUS_HEADS = {f"{category}+": category for category in ("AdjP", "PP", "NP", "AdvP")}
 CORRELATIVE_MARKERS = {"both", "either", "neither"}
 ADJUNCT_PREPOSITIONS = {"although", "though", "if", "unless", "when", "whenever", "while"}
 APPROXIMATORS = {"about", "around", "over", "under"}
-TEMPORAL_PRONOUNS = {"today", "tonight", "tomorrow", "yesterday"}
+DEICTIC_TEMPORAL_NOUNS = {"today", "tonight", "tomorrow", "yesterday"}
 WH_DETERMINATIVES = {"what", "which"}
 ADVERBIAL_PREPOSITIONS = {"downstairs", "downtown", "down-town", "instead", "upstairs"}
 MEASUREMENT_UNITS = set(
@@ -390,20 +390,27 @@ def phrase_category(tree, index):
     return categories.pop() if len(categories) == 1 else category
 
 
-def temporal_pronoun_head(tree, index):
+def deictic_temporal_noun(node):
+    form = (node.text or "").casefold().replace("’", "'")
+    return form.removesuffix("'s") in DEICTIC_TEMPORAL_NOUNS
+
+
+def temporal_non_nominal_head(tree, index):
     phrase = tree.tokens[index]
-    if phrase.constituent != "AdvP" or phrase.deprel not in {"Mod", "Supplement"}:
+    expected = {"AdvP": "Adv", "PP": "P"}.get(phrase.constituent)
+    if expected is None:
         return None
     children = tree.children.get(index, ())
-    if len(children) != 1:
+    heads = [child for child in children if tree.tokens[child].deprel == "Head"]
+    if len(heads) != 1:
         return None
-    head, = children
+    head, = heads
     node = tree.tokens[head]
-    if ((node.deprel, node.constituent) == ("Head", "Adv")
-            and (node.text or "").casefold() in TEMPORAL_PRONOUNS
-            and not node.label and not node.correct):
-        return head
-    return None
+    if node.constituent != expected or not deictic_temporal_noun(node) or node.label or node.correct:
+        return None
+    if any(tree.tokens[child].deprel not in {"Mod", "Marker"} for child in children if child != head):
+        return None
+    return head
 
 
 def analytic_comparative_modifier(tree, index):
@@ -646,8 +653,10 @@ def patterns(tree):
             yield "wh_determinative_tagged_pronoun", index
         if (node.deprel, node.constituent) == ("Particle", "P"):
             yield "particle_requires_pp", index
-        if temporal_pronoun_head(tree, index) is not None:
-            yield "temporal_pronoun_as_adverb", index
+        if node.constituent == "N_pro" and deictic_temporal_noun(node):
+            yield "deictic_temporal_noun_as_pronoun", index
+        if temporal_non_nominal_head(tree, index) is not None:
+            yield "deictic_temporal_noun_in_non_nominal_phrase", index
         if analytic_comparative_modifier(tree, index) is not None:
             yield "comparative_degree_determinative_as_adverb", index
         if split_a_few(tree, index) is not None:

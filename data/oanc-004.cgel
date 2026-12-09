@@ -24308,7 +24308,7 @@
                 :Supplement (NP
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "today")))
+                            :Head (N :t "today")))
                     :Head (Nom
                         :Flat (N :t "Paradise")
                         :Flat (N :t "Island" :p "),"))))))
@@ -30554,7 +30554,7 @@
                                         :Subj (y / GAP)
                                         :Mod (NP
                                             :Head (Nom
-                                                :Head (N_pro :t "today")))
+                                                :Head (N :t "today")))
                                         :Head (VP
                                             :Head (V_aux :t "is")
                                             :PredComp (NP
@@ -31068,7 +31068,7 @@
                                 :PredComp (x / GAP)
                                 :Mod (NP
                                     :Head (Nom
-                                        :Head (N_pro :t "today" :p ".")))))))))))
+                                        :Head (N :t "today" :p ".")))))))))))
 
 # sent_id = llm-cgel-50aa1ec0ef0d0edf769f
 # text = Selection of the patient population that may benefit from angiogenic therapy may thus have to involve screening for coexisting conditions that could be activated or worsened by exposure to proangiogenic agents.
@@ -32993,7 +32993,7 @@
                     :Head (N :t "edge" :p ",")))))
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "today")))
+            :Head (N :t "today")))
     :Subj (NP
         :Det (NP
             :Head (Nom
@@ -33440,7 +33440,7 @@
                     :Supplement (Clause
                         :Mod (NP
                             :Head (Nom
-                                :Head (N_pro :t "today")))
+                                :Head (N :t "today")))
                         :Head (VP
                             :Head (V :t "known" :xpos "VBN")
                             :Comp (PP
@@ -44023,7 +44023,7 @@
                 :Head (V :t "intervene")
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today")))
+                        :Head (N :t "today")))
                 :Mod (PP
                     :Head (P :t "in")
                     :Obj (NP
@@ -47961,7 +47961,7 @@
                 :Head (N :t "Ju" :p ")"))))
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "today")))
+            :Head (N :t "today")))
     :Head (VP
         :Head (V :t "varies")
         :Mod (AdvP
@@ -51784,7 +51784,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Det (DP
             :Head (D :t "the"))
@@ -54624,7 +54624,7 @@
     :Supplement (Clause
         :Supplement (NP
             :Head (Nom
-                :Head (N_pro :t "today" :p ",")))
+                :Head (N :t "today" :p ",")))
         :Subj (NP
             :Head (Nom
                 :Head (N_pro :t "you")))
@@ -54666,7 +54666,7 @@
                 :Head (Adj :t "strong")
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today")))
+                        :Head (N :t "today")))
                 :Comp (PP
                     :Head (P :t "as")
                     :Comp (PP
@@ -55762,7 +55762,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Subj (NP
         :Det (DP
             :Head (D :t "a"))
@@ -58896,7 +58896,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Subj (NP
         :Det (DP
             :Head (D :t "the"))
@@ -61041,7 +61041,7 @@
                                             :Head (N_pro :t "them")))
                                     :Mod (NP
                                         :Head (Nom
-                                            :Head (N_pro :t "today" :p ")")))))))))))
+                                            :Head (N :t "today" :p ")")))))))))))
     :Head (VP
         :Mod (PP
             :Head (P :t "in")
@@ -64112,7 +64112,7 @@
                                 :Head (V :t "go" :xpos "VB")
                                 :Mod (NP
                                     :Head (Nom
-                                        :Head (N_pro :t "today" :p ".")))))))))))
+                                        :Head (N :t "today" :p ".")))))))))))
 
 # sent_id = llm-cgel-4dcd6e567ba559f66fcc
 # text = Some hypnotherapeutic interventions require a large number of sessions.
@@ -77570,7 +77570,7 @@
     :Coordinate (Clause
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today")))
+                :Head (N :t "today")))
         :Subj (NP
             :Head (Nom
                 :Head (N_pro :t "there")))
@@ -82987,7 +82987,7 @@
                     :Head (Adj :t "alive"))
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today"))))))
+                        :Head (N :t "today"))))))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "he")))
@@ -89318,7 +89318,7 @@
                                 :Head (N :t "Intel")))
                         :Mod (NP
                             :Head (Nom
-                                :Head (N_pro :t "today"))))))))
+                                :Head (N :t "today"))))))))
     :Head (VP
         :Head (V :t "emphasized" :xpos "VBD")
         :Comp (Clause
@@ -92283,7 +92283,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Mod (PP
         :Head (P :t "in")
         :Obj (NP
@@ -95609,7 +95609,7 @@
                     :Head (N :t "language")))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today" :p ",")))))
+                    :Head (N :t "today" :p ",")))))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "we")))
@@ -110050,7 +110050,7 @@
                         :Head (N :t "suit"))))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "yesterday")))
+                    :Head (N :t "yesterday")))
             :Mod (PP
                 :Head (P :t "against")
                 :Obj (NP
@@ -111402,7 +111402,7 @@
                                                                 :Obj (w / GAP)
                                                                 :Mod (NP
                                                                     :Head (Nom
-                                                                        :Head (N_pro :t "today" :p ".")))))))))))))))))))
+                                                                        :Head (N :t "today" :p ".")))))))))))))))))))
 
 # sent_id = llm-cgel-f4e8a80465ce7dd1491c
 # text = Tax reform in the 1980s was a grand bargain--it eliminated tax favoritism for some in exchange for lowering tax rates for all.
@@ -123643,7 +123643,7 @@
                         :Head (N :t "India"))))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today" :p ","))))
+                    :Head (N :t "today" :p ","))))
         :Supplement (AdjP
             :Mod (AdvP
                 :Head (Adv :t "as"))

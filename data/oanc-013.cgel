@@ -2000,7 +2000,7 @@
                     :Head (AdjP
                         :Mod (NP
                             :Head (Nom
-                                :Head (N_pro :t "today")))
+                                :Head (N :t "today")))
                         :Head (Adj :t "traffic-choked" :p ")"))))
             :Head (Nom
                 :Flat (N :t "Gran")
@@ -15821,7 +15821,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N :t "dozens")
@@ -53602,7 +53602,7 @@
                     :Head (N :t "due")))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today" :p "."))))))
+                    :Head (N :t "today" :p "."))))))
 
 # sent_id = llm-cgel-7dcc57efa3fd81a311a8
 # text = Additionally, Hankinson was instrumental in securing $5 million in Crime Victim Compensation funds, dedicated to the provision of civil legal services for low- income crime victims.
@@ -84140,7 +84140,7 @@
                 :Head (P :t "of")
                 :Obj (NP
                     :Head (Nom
-                        :Head (N_pro :t "today"))))))
+                        :Head (N :t "today"))))))
     :Head (VP
         :Head (V_aux :t "are")
         :PredComp (NP
@@ -85677,7 +85677,7 @@
         :Comp (Clause
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today")))
+                    :Head (N :t "today")))
             :Subj (NP
                 :Mod (AdvP
                     :Head (Adv :t "only"))
@@ -85802,7 +85802,7 @@
                                                                 :Head (V :t "made" :xpos "VBN")
                                                                 :Mod (NP
                                                                     :Head (Nom
-                                                                        :Head (N_pro :t "today" :p ".")))))))))))))))))))
+                                                                        :Head (N :t "today" :p ".")))))))))))))))))))
 
 # sent_id = llm-cgel-b12a164c3e4795494922
 # text = The ten days of the Calgary Stampede in the first half of July are, by any standards, anthropological or purely hedonistic, a phenomenon to be experienced.
@@ -108582,7 +108582,7 @@
                                                                     :Head (VP
                                                                         :Mod (NP
                                                                             :Head (Nom
-                                                                                :Head (N_pro :t "today")))
+                                                                                :Head (N :t "today")))
                                                                         :Head (V :t "form" :xpos "VBP")
                                                                         :Obj (NP
                                                                             :Det (DP
@@ -127403,7 +127403,7 @@
     :Subj (NP
         :Det (NP
             :Head (Nom
-                :Head (N_pro :t "Today’s")))
+                :Head (N :t "Today’s")))
         :Head (Nom
             :Flat (N :t "Las")
             :Flat (N :t "Vegas")))
@@ -127616,7 +127616,7 @@
         :Head (Clause
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today")))
+                    :Head (N :t "today")))
             :Subj (NP
                 :Head (Nom
                     :Head (N :t "Acapulco")))
@@ -129311,7 +129311,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "it")))
@@ -129685,7 +129685,7 @@
                                     :Head (VP
                                         :Mod (NP
                                             :Head (Nom
-                                                :Head (N_pro :t "today")))
+                                                :Head (N :t "today")))
                                         :Mod (AdvP
                                             :Head (Adv :t "still"))
                                         :Head (V :t "tempt" :xpos "VBP")
@@ -131706,7 +131706,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Head (Clause
         :Subj (NP
             :Det (DP

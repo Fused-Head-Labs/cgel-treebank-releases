@@ -13980,7 +13980,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Subj (NP
         :Head (Nom
             :Flat (N :t "Las")
@@ -21605,7 +21605,7 @@
         :Obj (NP
             :Det (NP
                 :Head (Nom
-                    :Head (N_pro :t "today’s")))
+                    :Head (N :t "today’s")))
             :Head (Nom
                 :Mod (AdjP
                     :Head (Adj :t "enormous"))
@@ -26072,7 +26072,7 @@
                         :Head (P :t "there"))
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "today")))
+                            :Head (N :t "today")))
                     :Mod (Clause
                         :Head (VP
                             :Head (V_aux :t "to")
@@ -45900,7 +45900,7 @@
                 :Head (V_aux :t "do")
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today" :p ","))))))
+                        :Head (N :t "today" :p ","))))))
     :Subj (NP
         :Head (Nom
             :Mod (AdjP
@@ -48696,7 +48696,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N :t "visitors")))
@@ -48863,7 +48863,7 @@
     :Subj (NP
         :Det (NP
             :Head (Nom
-                :Head (N_pro :t "today’s")))
+                :Head (N :t "today’s")))
         :Head (Nom
             :Head (N :t "cascade")
             :Comp (PP
@@ -57275,7 +57275,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Head (Clause
         :Subj (NP
             :Head (Nom
@@ -65762,7 +65762,7 @@
                         :Head (Adv :t "not"))
                     :Head (Adv :t "only"))
                 :Head (Nom
-                    :Head (N_pro :t "today")))
+                    :Head (N :t "today")))
             :Coordinate (PP
                 :Marker (Coordinator :t "but")
                 :Head (PP
@@ -69019,7 +69019,7 @@
                 :Head (N :t "reasons"))))
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "today" :p ",")))
+            :Head (N :t "today" :p ",")))
     :Subj (NP
         :Det (DP
             :Head (D :t "the"))
@@ -74860,7 +74860,7 @@
     :Head (Clause
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today")))
+                :Head (N :t "today")))
         :Subj (NP
             :Head (Nom
                 :Head (N :t "hunting")))
@@ -77741,7 +77741,7 @@
                                         :Head (N :t "smile")))
                                 :Mod (NP
                                     :Head (Nom
-                                        :Head (N_pro :t "today" :p ","))))))))))
+                                        :Head (N :t "today" :p ","))))))))))
     :Supplement (Clause
         :Prenucleus (x / AdjP
             :Mod (AdvP
@@ -81732,7 +81732,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Head (Clause
         :Subj (NP
             :Det (DP
@@ -83819,7 +83819,7 @@
                     :Head (V :t "found" :xpos "VBN")
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "today")))
+                            :Head (N :t "today")))
                     :Mod (PP
                         :Head (P :t "at")
                         :Obj (Coordination
@@ -89779,7 +89779,7 @@
                                     :Head (N :t "terms" :p ","))))
                         :Subj (NP
                             :Head (Nom
-                                :Head (N_pro :t "yesterday")))
+                                :Head (N :t "yesterday")))
                         :Head (VP
                             :Head (V_aux :t "was")
                             :PredComp (Coordination
@@ -100249,7 +100249,7 @@
                 :Head (Adj :t "sedate"))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today"))))
+                    :Head (N :t "today"))))
         :Coordinate (VP
             :Marker (Coordinator :t "and")
             :Head (VP
@@ -105669,7 +105669,7 @@
         :Comp (Clause
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today")))
+                    :Head (N :t "today")))
             :Subj (NP
                 :Head (Nom
                     :Head (N_pro :t "it")))
@@ -126569,7 +126569,7 @@
                                 :Head (P :t "of")
                                 :Obj (NP
                                     :Head (Nom
-                                        :Head (N_pro :t "today" :p ".")))))))))))
+                                        :Head (N :t "today" :p ".")))))))))))
 
 # sent_id = llm-cgel-ab051a9fa67f12b7cb42
 # text = A small group of Indian Muslims at Cambridge came up with the name Pakistan, using the initials of the Punjab, Afghania (N.W.
@@ -135340,7 +135340,7 @@
                 :Head (Adj :t "visible")
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today"))))))
+                        :Head (N :t "today"))))))
     :Head (VP
         :Head (V_aux :t "are")
         :PredComp (NP

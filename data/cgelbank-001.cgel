@@ -9648,7 +9648,7 @@
                     :Head (Adv :t "there")))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "yesterday" :p ":")))))
+                    :Head (N :t "yesterday" :p ":")))))
     :Coordinate (Clause
         :Subj (NP
             :Head (Nom

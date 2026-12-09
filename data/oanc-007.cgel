@@ -4846,8 +4846,9 @@
 # draft_wire_format = depth_rows
 # validator_notices = 7
 (Clause
-    :Mod (AdvP
-        :Head (Adv :t "Today"))
+    :Mod (NP
+        :Head (Nom
+            :Head (N :t "Today")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "it")))
@@ -6208,8 +6209,9 @@
                                     :Mod (AdjP
                                         :Head (Adj :t "chauffeured"))
                                     :Head (N :t "town-cars")))))))
-            :Mod (AdvP
-                :Head (Adv :t "today"))
+            :Mod (NP
+                :Head (Nom
+                    :Head (N :t "today")))
             :Head (VP
                 :Head (V :t "steer")
                 :PredComp (AdjP
@@ -14975,8 +14977,9 @@
     :Coordinate (Clause
         :Marker (Coordinator :t "and")
         :Head (Clause
-            :Mod (AdvP
-                :Head (Adv :t "today"))
+            :Mod (NP
+                :Head (Nom
+                    :Head (N :t "today")))
             :Subj (NP
                 :Head (Nom
                     :Head (N_pro :t "it")))
@@ -27976,8 +27979,9 @@
                         :Obj (NP
                             :Head (Nom
                                 :Head (N :t "Chicanos"))))
-                    :Mod (AdvP
-                        :Head (Adv :t "today"))))))
+                    :Mod (NP
+                        :Head (Nom
+                            :Head (N :t "today")))))))
     :Head (VP
         :Head (V :t "come" :xpos "VBP")
         :Comp (PP
@@ -29296,8 +29300,9 @@
                         :Mod (DP
                             :Head (D :t "71" :xpos "CD"))
                         :Head (N :t "years"))
-                    :Mod (AdvP
-                        :Head (Adv :t "today" :p ".")))))))
+                    :Mod (NP
+                        :Head (Nom
+                            :Head (N :t "today" :p "."))))))))
 
 # sent_id = llm-cgel-d5fa36513bcf857e69c3
 # text = The Danza de los Matachines is probably the only ritual dance that is danced by both Hispanic and Native American communities in New Mexico.
@@ -50186,7 +50191,7 @@
                     :Head (V :t "practiced" :xpos "VBN")
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "today")))))))
+                            :Head (N :t "today")))))))
     :Head (VP
         :Head (V :t "trace" :xpos "VBP")
         :Obj (NP
@@ -52769,7 +52774,7 @@
                                 :Flat (N :t "Bradley"))))))))
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "today")))
+            :Head (N :t "today")))
     :Head (VP
         :Head (V :t "looks" :xpos "VBZ")
         :Comp (PP
@@ -66872,7 +66877,7 @@
     :Head (Clause
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "yesterday")))
+                :Head (N :t "yesterday")))
         :Head (Clause
             :Subj (NP
                 :Head (Nom
@@ -70628,7 +70633,7 @@
                                 :Head (N :t "papers"))))
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "today")))))))
+                            :Head (N :t "today")))))))
     :Head (VP
         :Head (V :t "credit" :xpos "VBP")
         :Obj (NP
@@ -76987,7 +76992,7 @@
                             :Head (V :t "dropped" :xpos "VBN")
                             :Mod (NP
                                 :Head (Nom
-                                    :Head (N_pro :t "yesterday")))
+                                    :Head (N :t "yesterday")))
                             :Comp (PP
                                 :Head (P :t "from")
                                 :Obj (NP
@@ -78951,7 +78956,7 @@
                                                                             :Head (N :t "masculinity"))))
                                                                 :Mod (NP
                                                                     :Head (Nom
-                                                                        :Head (N_pro :t "today" :p ".")))))))))))))
+                                                                        :Head (N :t "today" :p ".")))))))))))))
                         :Mod (x / GAP)))))))
 
 # sent_id = llm-cgel-29e5a3d691a8756c7239
@@ -79562,7 +79567,7 @@
                     :Head (N :t "system")))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today" :p ")."))))))
+                    :Head (N :t "today" :p ")."))))))
 
 # sent_id = llm-cgel-c6d60d8592862b41247d
 # text = To test this further, we generated an in-frame deletion of this region, as originally intended, that showed normal function [ 20 ] . Another domain critical for EC coupling is Csk35 downstream from Peptide A (Leu720-Gln765).
@@ -103910,8 +103915,9 @@
                 :Coordinate (AdjP
                     :Marker (Coordinator :t "and")
                     :Head (Adj :t "forlorn")))
-            :Mod (AdvP
-                :Head (Adv :t "today")))
+            :Mod (NP
+                :Head (Nom
+                    :Head (N :t "today"))))
         :Coordinate (VP
             :Marker (Coordinator :t "and")
             :Head (V_aux :t "may")
@@ -109862,8 +109868,9 @@
         :Comp (Clause
             :Head (VP
                 :Head (V :t "commemorated" :xpos "VBN")
-                :Mod (AdvP
-                    :Head (Adv :t "today"))
+                :Mod (NP
+                    :Head (Nom
+                        :Head (N :t "today")))
                 :Mod (PP
                     :Head (P :t "in")
                     :Obj (NP
@@ -110582,8 +110589,9 @@
 # draft_wire_format = depth_rows
 # validator_notices = 2
 (Clause
-    :Supplement (AdvP
-        :Head (Adv :t "Today" :p ","))
+    :Supplement (NP
+        :Head (Nom
+            :Head (N :t "Today" :p ",")))
     :Mod (PP
         :Head (P :t "at")
         :Obj (NP

@@ -12418,8 +12418,9 @@
 # draft_wire_format = depth_rows
 # validator_notices = 8
 (Clause
-    :Mod (AdvP
-        :Head (Adv :t "Today" :p ",“"))
+    :Mod (NP
+        :Head (Nom
+            :Head (N :t "Today" :p ",“")))
     :Subj (NP
         :Head (Nom
             :Mod (AdjP
@@ -15205,7 +15206,7 @@
                 :Head (N :t "Painters")))
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today")))
+                :Head (N :t "today")))
         :Head (VP
             :Head (V :t "feature" :xpos "VBP")
             :Obj (Coordination
@@ -28225,7 +28226,7 @@
                                                     :Head (N_pro :t "you"))))
                                         :Mod (NP
                                             :Head (Nom
-                                                :Head (N_pro :t "today")))
+                                                :Head (N :t "today")))
                                         :Comp (PP
                                             :Head (P :t "about")
                                             :Obj (NP
@@ -29562,7 +29563,7 @@
                             :Head (V :t "beginning" :xpos "VBG")
                             :Mod (NP
                                 :Head (Nom
-                                    :Head (N_pro :t "today")))))
+                                    :Head (N :t "today")))))
                     :Comp (PP
                         :Head (P :t "between")
                         :Obj (Coordination
@@ -51213,7 +51214,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N :t "millions")
@@ -52831,7 +52832,7 @@
                     :Head (N :t "dismissal")
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "yesterday")))
+                            :Head (N :t "yesterday")))
                     :Comp (PP
                         :Head (P :t "of")
                         :Obj (NP
@@ -57445,7 +57446,7 @@
                         :Supplement (NP
                             :Mod (NP
                                 :Head (Nom
-                                    :Head (N_pro :t "today")))
+                                    :Head (N :t "today")))
                             :Head (NP
                                 :Det (DP
                                     :Head (D :t "the"))
@@ -64275,7 +64276,7 @@
             :Marker (Coordinator :t "and")
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today")))
+                    :Head (N :t "today")))
             :Head (VP
                 :Head (V_aux :t "is")
                 :PredComp (NP
@@ -69444,7 +69445,7 @@
                             :Head (Adj :t "sick"))
                         :Mod (NP
                             :Head (Nom
-                                :Head (N_pro :t "today" :p ".")))))))))
+                                :Head (N :t "today" :p ".")))))))))
 
 # sent_id = llm-cgel-eda6a937e115bd7e5667
 # text = In these experiments, the two variables are the label intensities of two fluorescent labels representing the two proteins of interest in the experiment.
@@ -71893,7 +71894,7 @@
                         :Head (P :t "before")
                         :Obj (NP
                             :Head (Nom
-                                :Head (N_pro :t "yesterday" :p "("))))))
+                                :Head (N :t "yesterday" :p "("))))))
             :Supplement (NP
                 :Head (Nom
                     :Head (N :t "day")
@@ -78421,7 +78422,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Yesterday")))
+            :Head (N :t "Yesterday")))
     :Subj (Coordination
         :Coordinate (NP
             :Head (Nom
@@ -87941,7 +87942,7 @@
                 :Head (N :t "column")
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today" :p ","))))))
+                        :Head (N :t "today" :p ","))))))
     :Subj (NP
         :Head (Nom
             :Head (Nom
@@ -107009,7 +107010,7 @@
                                     :Head (N :t "Israel"))))
                         :Mod (NP
                             :Head (Nom
-                                :Head (N_pro :t "today" :p ".\"")))))))))
+                                :Head (N :t "today" :p ".\"")))))))))
 
 # sent_id = llm-cgel-b1d5b392608ce707c186
 # text = They have conducted the exacting investigative work upon which the Commission has built.
@@ -126371,7 +126372,7 @@
                     :Head (N :t "settlement")))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today" :p ",")))))
+                    :Head (N :t "today" :p ",")))))
     :Coordinate (Clause
         :Marker (Coordinator :t "but")
         :Head (Clause
@@ -138136,7 +138137,7 @@
                 :Head (V :t "continues" :xpos "VBZ")
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today" :p ".")))))))
+                        :Head (N :t "today" :p ".")))))))
 
 # sent_id = llm-cgel-24effb47cfb3f4b16722
 # text = In the previous chapter, we discussed ecosystems as self-organized critical.

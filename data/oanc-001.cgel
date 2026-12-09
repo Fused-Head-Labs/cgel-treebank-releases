@@ -12469,7 +12469,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Subj (NP
         :Det (DP
             :Head (D :t "the"))
@@ -14561,7 +14561,7 @@
                                                 :Head (N :t "wares")))
                                         :Mod (NP
                                             :Head (Nom
-                                                :Head (N_pro :t "today" :p ":"))))))))))))
+                                                :Head (N :t "today" :p ":"))))))))))))
     :Supplement (Clause
         :Subj (NP
             :Det-Head (DP
@@ -15333,7 +15333,7 @@
                     :Obj (x / GAP)
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "today")))))))
+                            :Head (N :t "today")))))))
     :Head (VP
         :Head (V_aux :t "was")
         :Comp (Clause
@@ -28521,7 +28521,7 @@
         :Head (Clause
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today")))
+                    :Head (N :t "today")))
             :Subj (NP
                 :Head (Nom
                     :Head (N_pro :t "it")))
@@ -41052,7 +41052,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "there")))
@@ -49724,7 +49724,7 @@
 (Clause
     :Supplement (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Supplement (PP
         :Head (P :t "as")
         :Comp (AdvP
@@ -53873,7 +53873,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Mod (Nom
@@ -58118,7 +58118,7 @@
                                     :Head (Adj :t "prevalent")
                                     :Mod (NP
                                         :Head (Nom
-                                            :Head (N_pro :t "today" :p "."))))))))))))
+                                            :Head (N :t "today" :p "."))))))))))))
 
 # sent_id = llm-cgel-fb3ba3a4e78be67dd653
 # text = He measured that the heart beat 60–100 times per minute.
@@ -66501,7 +66501,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Mod (Nom
@@ -78723,10 +78723,11 @@
                                                             :Head (Adj :t "treacherous"))
                                                         :Head (N :t "shoals" :p ";"))))))))))))))
     :Coordinate (Clause
-        :Mod (AdvP
+        :Mod (NP
             :Mod (AdvP
                 :Head (Adv :t "even"))
-            :Head (Adv :t "today"))
+            :Head (Nom
+                :Head (N :t "today")))
         :Subj (NP
             :Head (Nom
                 :Head (Nom
@@ -81512,7 +81513,7 @@
             :Head (N :t "production")
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today")))))
+                    :Head (N :t "today")))))
     :Head (VP
         :Head (V_aux :t "is")
         :PredComp (NP
@@ -81886,7 +81887,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Det (DP
             :Head (D :t "the"))
@@ -85305,7 +85306,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Det (DP
             :Head (D :t "the"))
@@ -117121,9 +117122,10 @@
                             :Head (D :t "the"))
                         :Head (Nom
                             :Head (N :t "time"))))
-                :Coordinate (AdvP
+                :Coordinate (NP
                     :Marker (Coordinator :t "and")
-                    :Head (Adv :t "today" :p ",")))))
+                    :Head (Nom
+                        :Head (N :t "today" :p ","))))))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "it")))
@@ -129281,7 +129283,7 @@
                                         :Subj (b / GAP)
                                         :Mod (NP
                                             :Head (Nom
-                                                :Head (N_pro :t "today")))
+                                                :Head (N :t "today")))
                                         :Head (VP
                                             :Head (V :t "stands")
                                             :Comp (PP

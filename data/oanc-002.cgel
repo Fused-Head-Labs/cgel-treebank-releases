@@ -2946,7 +2946,7 @@
         :Head (Clause
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today")))
+                    :Head (N :t "today")))
             :Subj (NP
                 :Head (Nom
                     :Head (N_pro :t "it")))
@@ -12916,7 +12916,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "it")))
@@ -15421,7 +15421,7 @@
                                             :Head (N :t "place")))
                                     :Mod (NP
                                         :Head (Nom
-                                            :Head (N_pro :t "today")))
+                                            :Head (N :t "today")))
                                     :Mod (PP
                                         :Head (P :t "concerning")
                                         :Obj (NP
@@ -22553,7 +22553,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Subj (NP
         :Det (DP
             :Head (D :t "the"))
@@ -29623,7 +29623,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N :t "JNET")))
@@ -66407,7 +66407,7 @@
 (Clause
     :Supplement (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Mod (Nom
@@ -85629,7 +85629,7 @@
                                 :Head (N :t "teenagers"))))
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "today" :p "."))))))))
+                            :Head (N :t "today" :p "."))))))))
 
 # sent_id = llm-cgel-0983cf0cebbc4f721f2c
 # text = Currently, the NCI database can generate MAGE-ML documents for all submitted experiments.
@@ -88528,7 +88528,7 @@
     :Coordinate (Clause
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "Today")))
+                :Head (N :t "Today")))
         :Subj (NP
             :Head (Nom
                 :Head (N_pro :t "they")))
@@ -96234,7 +96234,7 @@
                                     :Head (N :t "room")))))
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "today")))
+                            :Head (N :t "today")))
                     :Mod (PP
                         :Head (P :t "after")
                         :Comp (Clause
@@ -96254,7 +96254,7 @@
                                                                 :Head (N :t "questions")))
                                                         :Mod (NP
                                                             :Head (Nom
-                                                                :Head (N_pro :t "yesterday")))
+                                                                :Head (N :t "yesterday")))
                                                         :Mod (PP
                                                             :Head (P :t "about")
                                                             :Obj (NP
@@ -103536,7 +103536,7 @@
                             :Head (N :t "Qaeda"))))
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today" :p ","))))))
+                        :Head (N :t "today" :p ","))))))
     :Subj (NP
         :Det-Head (DP
             :Head (D :t "this")))
@@ -128350,7 +128350,7 @@
     :Marker (Coordinator :t "But")
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "today" :p ",")))
+            :Head (N :t "today" :p ",")))
     :Subj (NP
         :Det (DP
             :Head (D :t "the"))
@@ -129542,7 +129542,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Flat (N :t "San")
@@ -131886,7 +131886,7 @@
         :Head (V :t "notes")
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today" :p ",")))
+                :Head (N :t "today" :p ",")))
         :Supplement (AdvP
             :Head (Adv :t "though" :p ","))
         :Comp (Clause

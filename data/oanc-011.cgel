@@ -819,7 +819,7 @@
                                                                     :Head (N :t "p.m.")))
                                                             :Mod (NP
                                                                 :Head (Nom
-                                                                    :Head (N_pro :t "today")))
+                                                                    :Head (N :t "today")))
                                                             :Mod (PP
                                                                 :Head (P :t "on")
                                                                 :Obj (NP
@@ -3773,7 +3773,7 @@
                         :Head (N :t "interpretation")))
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today" :p ".")))))))
+                        :Head (N :t "today" :p ".")))))))
 
 # sent_id = llm-cgel-a110d40bbb58d1ad27e6
 # text = Include such factors as short time frames, the deletion of original computer files, and the lack of access to needed documents.
@@ -24357,7 +24357,7 @@
                                                     :Head (Adv :t "even"))
                                                 :Head (NP
                                                     :Head (Nom
-                                                        :Head (N_pro :t "today")
+                                                        :Head (N :t "today")
                                                         :Mod (Clause_rel
                                                             :Prenucleus (y / PP
                                                                 :Head (P :t "when"))
@@ -72791,7 +72791,7 @@
                                                     :Head (V :t "survive")
                                                     :Mod (NP
                                                         :Head (Nom
-                                                            :Head (N_pro :t "today" :p "."))))))))))))))))
+                                                            :Head (N :t "today" :p "."))))))))))))))))
 
 # sent_id = llm-cgel-eacae2a123864ffb57ac
 # text = In AKXD28 mice, IOP elevation was first noted in a few mice at 11 months and mild RGC depletion (defined here as loss of cells in the RGC layer) was initially observed at 14 months.
@@ -72936,7 +72936,7 @@
                     :Obj (NP
                         :Det (NP
                             :Head (Nom
-                                :Head (N_pro :t "today’s")))
+                                :Head (N :t "today’s")))
                         :Head (Nom
                             :Head (N :t "Egypt" :p "."))))))))
 
@@ -74074,7 +74074,7 @@
                                                 :Head (V :t "recognized" :xpos "VBN")
                                                 :Mod (NP
                                                     :Head (Nom
-                                                        :Head (N_pro :t "today" :p ".")))))))))))))))
+                                                        :Head (N :t "today" :p ".")))))))))))))))
 
 # sent_id = llm-cgel-9d3c5d02c45c1661f981
 # text = At this point I should own up to my bias: My wife and I are failed Ferberizers.
@@ -93021,7 +93021,7 @@
                     :Head (V :t "remembered")
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "today")))
+                            :Head (N :t "today")))
                     :Comp (PP
                         :Head (P :t "as")
                         :Obj (NP
@@ -95449,7 +95449,7 @@
                         :Head (V :t "performed" :xpos "VBN")
                         :Mod (NP
                             :Head (Nom
-                                :Head (N_pro :t "today"))))))))
+                                :Head (N :t "today"))))))))
     :Head (VP
         :Head (V_aux :t "was")
         :Comp (Clause
@@ -96134,7 +96134,7 @@
                                         :PredComp (x / GAP)
                                         :Mod (NP
                                             :Head (Nom
-                                                :Head (N_pro :t "today" :p ",")))))
+                                                :Head (N :t "today" :p ",")))))
                                 :Supplement (Clause_rel
                                     :Prenucleus (y / NP
                                         :Det-Head (DP
@@ -96532,7 +96532,7 @@
                                             :Obj (x / GAP)
                                             :Mod (NP
                                                 :Head (Nom
-                                                    :Head (N_pro :t "today" :p ",")))))))))))))
+                                                    :Head (N :t "today" :p ",")))))))))))))
     :Coordinate (Clause
         :Marker (Coordinator :t "but")
         :Head (Clause
@@ -102446,7 +102446,7 @@
         :Head (Adv :t "Maybe"))
     :Subj (NP
         :Head (Nom
-            :Head (N_pro :t "tomorrow")))
+            :Head (N :t "tomorrow")))
     :Head (VP
         :Head (V_aux :t "will")
         :Comp (Clause
@@ -114402,7 +114402,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Mod (PP
         :Head (P :t "with")
         :Obj (NP
@@ -115969,7 +115969,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today")))
+            :Head (N :t "Today")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "it")))
@@ -126797,7 +126797,7 @@
                                                 :Head (Adj :t "such")))
                                         :Mod (NP
                                             :Head (Nom
-                                                :Head (N_pro :t "today" :p ".")))))))))))))
+                                                :Head (N :t "today" :p ".")))))))))))))
 
 # sent_id = llm-cgel-83dfeceefba79ae9523f
 # text = When compared by outlet type, the intervention appears to have had a significant impact on shops' and pharmacies' knowledge, but not private clinics (see Table 4).
@@ -134911,7 +134911,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Tonight" :p ",")))
+            :Head (N :t "Tonight" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "we")))

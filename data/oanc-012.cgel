@@ -13195,7 +13195,7 @@
             :Head (VP
                 :Mod (NP
                     :Head (Nom
-                        :Head (N_pro :t "today")))
+                        :Head (N :t "today")))
                 :Head (V :t "known" :xpos "VBN")
                 :Comp (PP
                     :Head (P :t "as")
@@ -20524,7 +20524,7 @@
                     :Head (V :t "announced" :xpos "VBD")
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "yesterday")))
+                            :Head (N :t "yesterday")))
                     :Obj (NP
                         :Det (DP
                             :Head (D :t "a"))
@@ -42116,7 +42116,7 @@
                                 :Head (P :t "here"))
                             :Mod (NP
                                 :Head (Nom
-                                    :Head (N_pro :t "today")))
+                                    :Head (N :t "today")))
                             :Mod (Clause
                                 :Head (VP
                                     :Head (V_aux :t "to")
@@ -54608,7 +54608,7 @@
                             :Head (N :t "place")))))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today")))))
+                    :Head (N :t "today")))))
     :Head (VP
         :Head (V_aux :t "is")
         :PredComp (NP
@@ -70717,7 +70717,7 @@
                         :Head (V :t "recognized" :xpos "VBN")
                         :Mod (NP
                             :Head (Nom
-                                :Head (N_pro :t "today")))
+                                :Head (N :t "today")))
                         :Comp (PP
                             :Head (P :t "as")
                             :Comp (AdjP
@@ -75787,7 +75787,7 @@
                                     :Obj (x / GAP)
                                     :Mod (NP
                                         :Head (Nom
-                                            :Head (N_pro :t "today"))))))))))
+                                            :Head (N :t "today"))))))))))
         :Head (VP
             :Head (V_aux :t "was")
             :Comp (Clause
@@ -95147,7 +95147,7 @@
                     :Obj (NP
                         :Det-Head (NP
                             :Head (Nom
-                                :Head (N_pro :t "today's" :p "--"))))))))
+                                :Head (N :t "today's" :p "--"))))))))
     :Head (VP
         :Head (V_aux :t "was")
         :Comp (Clause
@@ -110659,7 +110659,7 @@
     :Head (Clause
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today")))
+                :Head (N :t "today")))
         :Subj (NP
             :Head (Nom
                 :Head (N_pro :t "we")))
@@ -117705,7 +117705,7 @@
                             :Head (N :t "Bahamians")))))))
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "today")))
+            :Head (N :t "today")))
     :Head (VP
         :Head (V_aux :t "are")
         :PredComp (NP
@@ -124773,7 +124773,7 @@
     :Coordinate (Clause
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "Today" :p ",")))
+                :Head (N :t "Today" :p ",")))
         :Subj (NP
             :Head (Nom
                 :Head (N_pro :t "there")))
@@ -129519,7 +129519,7 @@
     :Head (Clause
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today")))
+                :Head (N :t "today")))
         :Head (Clause
             :Subj (NP
                 :Det (DP

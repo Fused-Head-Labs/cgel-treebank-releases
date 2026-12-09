@@ -17438,7 +17438,7 @@
                     :Head (Adj :t "available")
                     :Mod (NP
                         :Head (Nom
-                            :Head (N_pro :t "today" :p ","))))
+                            :Head (N :t "today" :p ","))))
                 :Supplement (AdjP
                     :Head (Adj :t "such")
                     :Comp (PP
@@ -22242,7 +22242,7 @@
                                                     :Head (N :t "managers")))
                                             :Mod (NP
                                                 :Head (Nom
-                                                    :Head (N_pro :t "today" :p "-"))))))))))
+                                                    :Head (N :t "today" :p "-"))))))))))
                 :Supplement (NP
                     :Det-Head (DP
                         :Head (D :t "one"))
@@ -30223,7 +30223,7 @@
                                         :Head (N :t "Woodburn")))))
                         :Mod (NP
                             :Head (Nom
-                                :Head (N_pro :t "today"))))))))
+                                :Head (N :t "today"))))))))
     :Head (VP
         :Head (V_aux :t "are")
         :PredComp (AdjP
@@ -31026,7 +31026,7 @@
                 :Head (N_pro :t "them")))
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "today")))
+                :Head (N :t "today")))
         :Comp (PP
             :Head (P :t "as")
             :PredComp (NP
@@ -32854,7 +32854,7 @@
             :Head (N :t "people")
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today")))))
+                    :Head (N :t "today")))))
     :Head (VP
         :Head (V_aux :t "are")
         :Comp (Clause
@@ -37520,7 +37520,7 @@
                                     :Head (N :t "7:30" :xpos "CD"))))
                         :Mod (NP
                             :Head (Nom
-                                :Head (N_pro :t "tonight")))
+                                :Head (N :t "tonight")))
                         :Mod (PP
                             :Head (P :t "at")
                             :Obj (NP
@@ -38917,7 +38917,7 @@
                                     :Comp (x / GAP)
                                     :Mod (NP
                                         :Head (Nom
-                                            :Head (N_pro :t "today" :p "."))))))))))))
+                                            :Head (N :t "today" :p "."))))))))))))
 
 # sent_id = llm-cgel-20d1f30b2bea3d2bbd94
 # text = The folklore of the region was recognized to be important, and Margarite Collier, an elementary school teacher, organized a Mexican Folklore Club at Carrillo School in Tucson in 1935.
@@ -47786,7 +47786,7 @@
                 :Head (P :t "of")
                 :Obj (NP
                     :Head (Nom
-                        :Head (N_pro :t "today"))))))
+                        :Head (N :t "today"))))))
     :Head (VP
         :Head (V_aux :t "is")
         :PredComp (NP
@@ -52661,7 +52661,7 @@
                     :Head (Adj :t "high")))
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "yesterday" :p ":")))))
+                    :Head (N :t "yesterday" :p ":")))))
     :Supplement (Coordination
         :Coordinate (Clause
             :Subj (NP
@@ -53217,7 +53217,7 @@
                                                 :Head (N :t "Mexico")))))
                                 :Mod (NP
                                     :Head (Nom
-                                        :Head (N_pro :t "today" :p ","))))))))))
+                                        :Head (N :t "today" :p ","))))))))))
     :Coordinate (Clause
         :Marker (Coordinator :t "but")
         :Head (Clause
@@ -58201,7 +58201,7 @@
                 :Obj (NP
                     :Det (NP
                         :Head (Nom
-                            :Head (N_pro :t "today's")))
+                            :Head (N :t "today's")))
                     :Head (Nom
                         :Head (N :t "rulers"))))))
     :Head (VP
@@ -60946,7 +60946,7 @@
     :Coordinate (Clause
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "Today" :p ",")))
+                :Head (N :t "Today" :p ",")))
         :Subj (NP
             :Head (Nom
                 :Head (N :t "70%")
@@ -65245,7 +65245,7 @@
                                                                             :Head (V :t "seen" :xpos "VBN")
                                                                             :Mod (NP
                                                                                 :Head (Nom
-                                                                                    :Head (N_pro :t "today" :p "—")))))))))))))))
+                                                                                    :Head (N :t "today" :p "—")))))))))))))))
                             :Head (VP
                                 :Head (V :t "went" :xpos "VBD")
                                 :PredComp (AdjP
@@ -72208,7 +72208,7 @@
                                                     :Head (N :t "world")))))
                                     :Mod (NP
                                         :Head (Nom
-                                            :Head (N_pro :t "today")))))
+                                            :Head (N :t "today")))))
                             :Coordinate (NP
                                 :Marker (Coordinator :t "and")
                                 :Head (NP
@@ -80028,7 +80028,7 @@
                                     :Obj (x / GAP)
                                     :Mod (NP
                                         :Head (Nom
-                                            :Head (N_pro :t "yesterday" :p "."))))))))))))
+                                            :Head (N :t "yesterday" :p "."))))))))))))
 
 # sent_id = llm-cgel-a9d2b4d12aa2aa7b0212
 # text = We thank officials, past and present, who were generous with their time and provided us with insight.
@@ -82882,7 +82882,7 @@
     :Coordinate (Clause
         :Mod (NP
             :Head (Nom
-                :Head (N_pro :t "Today" :p ",")))
+                :Head (N :t "Today" :p ",")))
         :Subj (NP
             :Head (Nom
                 :Mod (Nom
@@ -83856,7 +83856,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Yesterday")))
+            :Head (N :t "Yesterday")))
     :Mod (PP
         :Head (P :t "in")
         :Obj (NP
@@ -109200,7 +109200,7 @@
                                         :Head (N :t "France"))))
                             :Mod (NP
                                 :Head (Nom
-                                    :Head (N_pro :t "today" :p "."))))))))))
+                                    :Head (N :t "today" :p "."))))))))))
 
 # sent_id = llm-cgel-b29218a39a65b8e44630
 # text = For example, if the average pressure in one part is higher than in another part, the first part can bulge the membrane into the second part.
@@ -109879,7 +109879,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Mod (PP
         :Head (P :t "with")
         :Comp (Clause
@@ -112620,7 +112620,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N_pro :t "I")))
@@ -117784,7 +117784,7 @@
 (Clause
     :Mod (NP
         :Head (Nom
-            :Head (N_pro :t "Today" :p ",")))
+            :Head (N :t "Today" :p ",")))
     :Subj (NP
         :Head (Nom
             :Head (N :t "Thompson")))
@@ -117995,7 +117995,7 @@
                                                         :Head (V_aux :t "is" :xpos "VBZ")
                                                         :Mod (NP
                                                             :Head (Nom
-                                                                :Head (N_pro :t "today" :p "."))))))))
+                                                                :Head (N :t "today" :p "."))))))))
                                     :Mod (x / GAP))))))))))
 
 # sent_id = llm-cgel-35d10ec6bcb08c8596ef
@@ -119360,7 +119360,7 @@
             :Mod (AdvP
                 :Head (Adv :t "even"))
             :Head (Nom
-                :Head (N_pro :t "today" :p ",")))
+                :Head (N :t "today" :p ",")))
         :Subj (NP
             :Det (DP
                 :Head (D :t "some"))
@@ -124314,7 +124314,7 @@
                 :Obj (NP
                     :Det (NP
                         :Head (Nom
-                            :Head (N_pro :t "yesterday's")))
+                            :Head (N :t "yesterday's")))
                     :Head (Nom
                         :Mod (Nom
                             :Head (N :t "press"))
@@ -131522,7 +131522,7 @@
                                                                     :Head (N_pro :t "them")))
                                                             :Mod (NP
                                                                 :Head (Nom
-                                                                    :Head (N_pro :t "today" :p "[")))))))))))))))))
+                                                                    :Head (N :t "today" :p "[")))))))))))))))))
     :Supplement (NP
         :Head (Nom
             :Head (N :t "1" :p "]."))))
@@ -131884,7 +131884,7 @@
                         :Head (Nom
                             :Mod (NP
                                 :Head (Nom
-                                    :Head (N_pro :t "tomorrow" :p "---")))
+                                    :Head (N :t "tomorrow" :p "---")))
                             :Head (Nom
                                 :Head (N :t "afternoon" :p ".")))))))))
 
@@ -137961,7 +137961,7 @@
         :Head (Clause
             :Mod (NP
                 :Head (Nom
-                    :Head (N_pro :t "today")))
+                    :Head (N :t "today")))
             :Subj (NP
                 :Head (Nom
                     :Head (Coordination

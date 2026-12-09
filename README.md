@@ -1,12 +1,12 @@
 # Fused-Head Labs CGEL treebank
 
-CGEL-style constituency trees for naturally occurring English sentences. Release v0.1.0 contains 51,288 model-drafted trees and 299 CGELBank reference trees. Their sentence texts total about 973,000 whitespace-delimited words. The drafts have passed structural and surface checks. Each draft records provenance and review status. The drafts have varying levels of manual review.
+CGEL-style constituency trees for naturally occurring English sentences. The snapshot on `main` contains 91,288 model-drafted trees and 299 CGELBank reference trees. Their sentence texts total about 1,777,000 whitespace-delimited words. The drafts have passed structural and surface checks. Each draft records provenance and review status. The drafts have varying levels of manual review.
 
 ## Data
 
 | Source | Draft trees | Files |
 | --- | ---: | --- |
-| Open American National Corpus | 34,911 | `data/oanc-*.cgel` |
+| Open American National Corpus | 74,911 | `data/oanc-*.cgel` |
 | UD English GUM | 6,899 | `data/gum-*.jsonl` |
 | UD English EWT | 9,243 | `data/ewt-*.jsonl` |
 | CGELBank inputs | 235 | `data/cgelbank-001.cgel` |
